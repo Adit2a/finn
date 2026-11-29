@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:17:27",
+ "generated_at": "2026-11-29T16:23:29",
  "window_days": 30,
  "holdings": [
   {
@@ -9778,172 +9778,6 @@
    "label": "Results"
   },
   {
-   "id": "106835025",
-   "symbol": "DEEPAKNTR",
-   "company": "Deepak Nitrite Limited",
-   "category": "results",
-   "headline": "Q2 FY27: revenue +62% YoY, PAT +235% YoY",
-   "why": null,
-   "score": 99,
-   "reasons": [
-    "PAT +235% YoY"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_29102026183918_NSE-29-10-2026-bm-ufr.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Outcome of Board Meeting",
-   "ts": "2026-10-30T18:46:15",
-   "related": [
-    {
-     "id": "106837186",
-     "headline": "Link of Recording",
-     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "pdf": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_30102026184526_NSE-CONCALL-AUDIO_RECORDING-882024.pdf",
-     "ts": "2026-10-30T18:46:15",
-     "category": "earnings_call"
-    }
-   ],
-   "results": {
-    "symbol": "DEEPAKNTR",
-    "quarter": "Q2 FY27",
-    "quarter_end": "2026-09-30",
-    "basis": "Consolidated",
-    "kind": "corporate",
-    "source": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1749364_29102026080541_WEB.xml",
-    "derived": [],
-    "metrics": [
-     {
-      "key": "revenue",
-      "label": "Revenue",
-      "value": 3076.37,
-      "qoq": 19.4,
-      "yoy": 61.8,
-      "prev_q": 2577.6,
-      "prev_y": 1901.89
-     },
-     {
-      "key": "ebitda",
-      "label": "EBITDA",
-      "value": 643.14,
-      "qoq": 16.0,
-      "yoy": 186.8,
-      "prev_q": 554.2,
-      "prev_y": 224.22
-     },
-     {
-      "key": "pbt",
-      "label": "PBT",
-      "value": 542.7,
-      "qoq": 16.1,
-      "yoy": 232.9,
-      "prev_q": 467.63,
-      "prev_y": 163.03
-     },
-     {
-      "key": "pat",
-      "label": "PAT",
-      "value": 397.68,
-      "qoq": 15.3,
-      "yoy": 234.9,
-      "prev_q": 345.01,
-      "prev_y": 118.75
-     }
-    ],
-    "ebitda_margin": 20.9,
-    "ebitda_margin_bps_yoy": 912
-   },
-   "tier": "act",
-   "label": "Results"
-  },
-  {
-   "id": "106834917",
-   "symbol": "COALINDIA",
-   "company": "Coal India Limited",
-   "category": "results",
-   "headline": "Q2 FY27: revenue +46% YoY, PAT +54% YoY",
-   "why": null,
-   "score": 97,
-   "reasons": [
-    "PAT +54% YoY"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_29102026181236_Result.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Outcome of Board Meeting",
-   "ts": "2026-10-30T14:56:00",
-   "related": [
-    {
-     "id": "106835008",
-     "headline": "Investor Presentation made by Company on the Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 2nd Quarter and half year ended 30th Sep 26",
-     "subject": "General Updates",
-     "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_29102026183725_Presentation.pdf",
-     "ts": "2026-10-29T18:37:33",
-     "category": "results"
-    },
-    {
-     "id": "106836353",
-     "headline": "Revised Investor Presentation made by Company on the Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 2nd Quarter and half year ended 30th Sep 26",
-     "subject": "General Updates",
-     "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_30102026145533_revised_presentation.pdf",
-     "ts": "2026-10-30T14:56:00",
-     "category": "results"
-    }
-   ],
-   "results": {
-    "symbol": "COALINDIA",
-    "quarter": "Q2 FY27",
-    "quarter_end": "2026-09-30",
-    "basis": "Consolidated",
-    "kind": "corporate",
-    "source": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1749146_29102026062347_WEB.xml",
-    "derived": [
-     "Q2 FY27"
-    ],
-    "metrics": [
-     {
-      "key": "revenue",
-      "label": "Revenue",
-      "value": 44178.74,
-      "qoq": -4.5,
-      "yoy": 46.4,
-      "prev_q": 46254.8,
-      "prev_y": 30186.7
-     },
-     {
-      "key": "ebitda",
-      "label": "EBITDA",
-      "value": 11152.57,
-      "qoq": -21.0,
-      "yoy": 25.9,
-      "prev_q": 14108.98,
-      "prev_y": 8856.61
-     },
-     {
-      "key": "pbt",
-      "label": "PBT",
-      "value": 8434.29,
-      "qoq": -26.5,
-      "yoy": 42.8,
-      "prev_q": 11479.04,
-      "prev_y": 5905.3
-     },
-     {
-      "key": "pat",
-      "label": "PAT",
-      "value": 6547.43,
-      "qoq": -26.0,
-      "yoy": 53.6,
-      "prev_q": 8849.81,
-      "prev_y": 4262.64
-     }
-    ],
-    "ebitda_margin": 25.2,
-    "ebitda_margin_bps_yoy": -410
-   },
-   "tier": "act",
-   "label": "Results"
-  },
-  {
    "id": "106836523",
    "symbol": "DIXON",
    "company": "Dixon Technologies (India) Limited",
@@ -10603,98 +10437,6 @@
    "label": "Fund raise"
   },
   {
-   "id": "106834087",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "results",
-   "headline": "Q2 FY27: revenue +17% YoY, PAT +7% YoY",
-   "why": null,
-   "score": 82,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140213_OutcomeofBM29102026signed.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Outcome of Board Meeting",
-   "ts": "2026-10-29T21:18:39",
-   "related": [
-    {
-     "id": "106834096",
-     "headline": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-     "subject": "Outcome of Board Meeting",
-     "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140936_OutcomeofBM29102026signed.pdf",
-     "ts": "2026-10-29T14:10:22",
-     "category": "results"
-    },
-    {
-     "id": "106834553",
-     "headline": "Investor Presentation",
-     "subject": "Investor Presentation",
-     "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026164544_SEIntimation_Investor_Presentation_Q2FY26-27pdfsigned.pdf",
-     "ts": "2026-10-29T16:45:56",
-     "category": "results"
-    },
-    {
-     "id": "106835385",
-     "headline": "Link of Recording",
-     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026211830_SE_intimation__Audio_Recording_Q2FY26-27signed.pdf",
-     "ts": "2026-10-29T21:18:39",
-     "category": "earnings_call"
-    }
-   ],
-   "results": {
-    "symbol": "ASIANPAINT",
-    "quarter": "Q2 FY27",
-    "quarter_end": "2026-09-30",
-    "basis": "Consolidated",
-    "kind": "corporate",
-    "source": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1749465_29102026092521_WEB.xml",
-    "derived": [],
-    "metrics": [
-     {
-      "key": "revenue",
-      "label": "Revenue",
-      "value": 9976.51,
-      "qoq": -5.4,
-      "yoy": 16.9,
-      "prev_q": 10541.94,
-      "prev_y": 8531.27
-     },
-     {
-      "key": "ebitda",
-      "label": "EBITDA",
-      "value": 1804.86,
-      "qoq": -25.1,
-      "yoy": 6.0,
-      "prev_q": 2409.61,
-      "prev_y": 1702.02
-     },
-     {
-      "key": "pbt",
-      "label": "PBT",
-      "value": 1435.79,
-      "qoq": -30.2,
-      "yoy": 6.1,
-      "prev_q": 2057.59,
-      "prev_y": 1353.22
-     },
-     {
-      "key": "pat",
-      "label": "PAT",
-      "value": 1085.35,
-      "qoq": -30.4,
-      "yoy": 6.6,
-      "prev_q": 1559.45,
-      "prev_y": 1018.23
-     }
-    ],
-    "ebitda_margin": 18.1,
-    "ebitda_margin_bps_yoy": -186
-   },
-   "tier": "act",
-   "label": "Results"
-  },
-  {
    "id": "106855625",
    "symbol": "TATAPOWER",
    "company": "Tata Power Company Limited",
@@ -10766,88 +10508,6 @@
      "subject": "Appointment",
      "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026220521_SE_intimation_-_Appointment_of_ID.pdf",
      "ts": "2026-11-06T22:06:58",
-     "category": "management_change"
-    }
-   ],
-   "tier": "act",
-   "label": "Management"
-  },
-  {
-   "id": "106834505",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "management_change",
-   "headline": "Noel N. Tata to retire as Chairman; Bahram Vakil appointed as new Chairman",
-   "why": "Leadership transition at the top with retirement of long-serving chairman Noel Tata and appointment of Bahram Vakil.",
-   "score": 81,
-   "reasons": [
-    "top-level role"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163122_AppointmentofDirector.pdf",
-   "people": [
-    {
-     "name": "Noel N. Tata",
-     "role": "Chairman and Director",
-     "change": "retired",
-     "effective": "11th November 2026",
-     "background": "Associated with the Company since 1997.",
-     "previous": "Chairman and Director of Trent Limited",
-     "reason": "Tata Group Governance Guidelines retirement requirements"
-    },
-    {
-     "name": "Bahram Vakil",
-     "role": "Chairman",
-     "change": "appointed",
-     "effective": "12th November 2026",
-     "background": null,
-     "previous": null,
-     "reason": null
-    },
-    {
-     "name": "Rajiv Dube",
-     "role": "Additional Director (Non-Executive, Non-Independent)",
-     "change": "appointed",
-     "effective": "30th October 2026",
-     "background": "Indian industry veteran with over 40 years of multi-sector experience at Tata and Aditya Birla. Former President of Tata Motors car business and executive director on Aditya Birla group board.",
-     "previous": "Executive Director on the group board of the Aditya Birla group",
-     "reason": null
-    },
-    {
-     "name": "Kalpana Merchant",
-     "role": "Independent Director",
-     "change": "appointed",
-     "effective": "30th October 2026",
-     "background": "Over 45 years of experience in the legal profession. Partner at Kanga & Co., AZB & Partners and Jerome Merchant + Partners. Holds Bachelor of Laws and Bachelor of Arts in Psychology, qualified solicitor.",
-     "previous": "Partner at Jerome Merchant + Partners / AZB & Partners / Kanga & Co.",
-     "reason": null
-    }
-   ],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Retirement",
-   "ts": "2026-10-29T16:32:13",
-   "related": [
-    {
-     "id": "106834503",
-     "headline": "Noel N. Tata to retire as Chairman; Bahram Vakil appointed as Chairman with new board additions",
-     "subject": "Appointment",
-     "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163044_AppointmentofDirector.pdf",
-     "ts": "2026-10-29T16:32:13",
-     "category": "management_change"
-    },
-    {
-     "id": "106834504",
-     "headline": "Noel N. Tata to retire as Chairman; Bahram Vakil appointed as Chairman",
-     "subject": "Change in Director(s)",
-     "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163102_AppointmentofDirector.pdf",
-     "ts": "2026-10-29T16:32:13",
-     "category": "management_change"
-    },
-    {
-     "id": "106834506",
-     "headline": "Noel N. Tata to retire as Chairman; Bahram Vakil appointed as Chairman",
-     "subject": "Appointment",
-     "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163140_AppointmentofDirector.pdf",
-     "ts": "2026-10-29T16:32:13",
      "category": "management_change"
     }
    ],
@@ -10943,24 +10603,6 @@
    "read_by": null,
    "subject": "General Updates",
    "ts": "2026-10-31T13:00:35",
-   "related": [],
-   "tier": "act",
-   "label": "M&A"
-  },
-  {
-   "id": "106833561",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "M&A",
-   "headline": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015   Voluntary strike off of Hamleys (Franchising) Limited",
-   "why": null,
-   "score": 72,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_29102026084603_SE_29102026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Other Restructuring",
-   "ts": "2026-10-29T08:55:40",
    "related": [],
    "tier": "act",
    "label": "M&A"
@@ -11588,21 +11230,21 @@
    "label": "Earnings call"
   },
   {
-   "id": "106834446",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
+   "id": "106836353",
+   "symbol": "COALINDIA",
+   "company": "Coal India Limited",
    "category": "results",
-   "headline": "Investor Presentation",
+   "headline": "Revised Investor Presentation made by Company on the Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 2nd Quarter and half year ended 30th Sep 26",
    "why": null,
    "score": 40,
    "reasons": [
     "supporting results document"
    ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_29102026161637_InvestorPresentationQ2FY27.pdf",
+   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_30102026145533_revised_presentation.pdf",
    "people": [],
    "read_by": null,
-   "subject": "Investor Presentation",
-   "ts": "2026-10-29T16:17:38",
+   "subject": "General Updates",
+   "ts": "2026-10-30T14:56:00",
    "related": [],
    "tier": "glance",
    "label": "Results"
@@ -11686,96 +11328,6 @@
    "related": [],
    "tier": "glance",
    "label": "Management"
-  },
-  {
-   "id": "106834102",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "dividend",
-   "headline": "Asian Paints approves interim dividend of Rs. 5.75 per equity share",
-   "why": "Interim dividend declaration provides direct cash return to shareholders.",
-   "score": 36,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026141409_OutcomeofBM29102026signed.pdf",
-   "people": [],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Press Release",
-   "ts": "2026-10-29T14:14:43",
-   "related": [],
-   "tier": "glance",
-   "label": "Dividend"
-  },
-  {
-   "id": "106835076",
-   "symbol": "COALINDIA",
-   "company": "Coal India Limited",
-   "category": "dividend",
-   "headline": "Shareholder Communication on Tax on 2nd Interim Dividend for TY 2026-27",
-   "why": null,
-   "score": 34,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_29102026185152_Sh_Comm.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-10-29T18:52:02",
-   "related": [],
-   "tier": "glance",
-   "label": "Dividend"
-  },
-  {
-   "id": "106834930",
-   "symbol": "COALINDIA",
-   "company": "Coal India Limited",
-   "category": "dividend",
-   "headline": "Record date for the purpose of Dividend  is 04-Nov-2026",
-   "why": null,
-   "score": 34,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_29102026181749_Dividend.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Record Date",
-   "ts": "2026-10-29T18:18:07",
-   "related": [],
-   "tier": "glance",
-   "label": "Dividend"
-  },
-  {
-   "id": "106834098",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "dividend",
-   "headline": "The Board of Directors at their meeting held today i.e., 29th October 2026, has, inter alia, approved the payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-   "why": null,
-   "score": 34,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026141215_OutcomeofBM29102026signed.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Updates",
-   "ts": "2026-10-29T14:12:34",
-   "related": [],
-   "tier": "glance",
-   "label": "Dividend"
-  },
-  {
-   "id": "106834090",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "dividend",
-   "headline": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-   "why": null,
-   "score": 34,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140642_OutcomeofBM29102026signed.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Dividend",
-   "ts": "2026-10-29T14:08:00",
-   "related": [],
-   "tier": "glance",
-   "label": "Dividend"
   },
   {
    "id": "106870392",
@@ -12016,42 +11568,6 @@
    "label": "Press release"
   },
   {
-   "id": "106834466",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "press_release",
-   "headline": "A press release dated October 29, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for thesecond quarter and half-year ended 30th September 2026",
-   "why": null,
-   "score": 32,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_29102026162053_PressReleaseOct2026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Press Release",
-   "ts": "2026-10-29T16:21:37",
-   "related": [],
-   "tier": "routine",
-   "label": "Press release"
-  },
-  {
-   "id": "106833712",
-   "symbol": "MARUTI",
-   "company": "Maruti Suzuki India Limited",
-   "category": "press_release",
-   "headline": "A press release dated October 29, 2026, titled \"Maruti Suzuki, India s No. 1 Electric Vehicle exporter, crosses EV exports of 50,000 units",
-   "why": null,
-   "score": 32,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/MARUTI_29102026104658_StxIntimation_EVExports.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Press Release",
-   "ts": "2026-10-29T10:50:48",
-   "related": [],
-   "tier": "routine",
-   "label": "Press release"
-  },
-  {
    "id": "106870715",
    "symbol": "HDFCBANK",
    "company": "HDFC Bank Limited",
@@ -12080,6 +11596,24 @@
    "related": [],
    "tier": "routine",
    "label": "Management"
+  },
+  {
+   "id": "106837186",
+   "symbol": "DEEPAKNTR",
+   "company": "Deepak Nitrite Limited",
+   "category": "earnings_call",
+   "headline": "Link of Recording",
+   "why": null,
+   "score": 30,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_30102026184526_NSE-CONCALL-AUDIO_RECORDING-882024.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "ts": "2026-10-30T18:46:15",
+   "related": [],
+   "tier": "routine",
+   "label": "Earnings call"
   },
   {
    "id": "106868969",
@@ -12286,6 +11820,24 @@
    "related": [],
    "tier": "routine",
    "label": "AGM / EGM"
+  },
+  {
+   "id": "106873607",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "investor_meetings",
+   "headline": "Schedule of meet",
+   "why": null,
+   "score": 8,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/DIXON_29112026132725_InvestorMeetIntimation29112026.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "ts": "2026-11-29T13:27:53",
+   "related": [],
+   "tier": "routine",
+   "label": "Investor meet"
   },
   {
    "id": "106872860",
@@ -13240,6 +12792,24 @@
    "related": [],
    "tier": "routine",
    "label": "Investor meet"
+  },
+  {
+   "id": "106873526",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "unclassified",
+   "headline": "Establishment of Euro Medium Term Note Programme (\"MTN Programme\")",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_28112026180421_BSENSEIntimationMTNCommittee_Approval_for_program_establishment.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "General Updates",
+   "ts": "2026-11-28T18:04:47",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
   },
   {
    "id": "106873341",
@@ -14464,42 +14034,6 @@
    "related": [],
    "tier": "routine",
    "label": "Routine"
-  },
-  {
-   "id": "106835437",
-   "symbol": "DEEPAKNTR",
-   "company": "Deepak Nitrite Limited",
-   "category": "unclassified",
-   "headline": "General Updates- Q2 & H1 FY2027 Results Presentation",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_29102026221311_DNL_-_Q2_FY27_Results_Presentation_V2.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-10-29T22:14:44",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106834418",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "unclassified",
-   "headline": "Outcome of Board Meeting held today i.e. 29th October 2026",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_29102026160446_DraftOutcomeofBM.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Outcome of Board Meeting",
-   "ts": "2026-10-29T16:08:05",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
   }
  ],
  "upcoming": [
@@ -14553,6 +14087,6 @@
   "in": 0,
   "out": 0,
   "models": [],
-  "remembered": 39
+  "remembered": 34
  }
 }
