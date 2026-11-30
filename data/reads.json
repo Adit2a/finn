@@ -1240,5 +1240,25 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-11-27T11:12:19"
+},
+"106874184": {
+"category": "management_change",
+"headline": "Ajay Kumar Shrivastava ceases to be Director (Engineering and R&D) due to superannuation",
+"why": null,
+"materiality": 20,
+"amount_cr": null,
+"people": [
+{
+"name": "Shri Ajay Kumar Shrivastava",
+"role": "Director (Engineering and Research & Development)",
+"change": "retired",
+"effective": "30th November, 2026",
+"background": null,
+"previous": null,
+"reason": "superannuation"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-11-30T15:38:00"
 }
 }

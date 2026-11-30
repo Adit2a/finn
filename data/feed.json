@@ -1,18 +1,13 @@
 {
- "generated_at": "2026-11-29T16:23:29",
+ "generated_at": "2026-11-30T17:39:02",
  "window_days": 30,
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries",
    "sector": "Conglomerate",
-   "mcap_cr": 1871008.0,
+   "mcap_cr": 1875618.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 1323.1,
-     "v": 14305844
-    },
     {
      "d": "2026-07-21",
      "c": 1303.7,
@@ -457,6 +452,11 @@
      "d": "2026-11-27",
      "c": 1382.6,
      "v": 12173225
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1383.4,
+     "v": 13382516
     }
    ]
   },
@@ -464,13 +464,8 @@
    "symbol": "HDFCBANK",
    "name": "HDFC Bank",
    "sector": "Bank",
-   "mcap_cr": 1323065.0,
+   "mcap_cr": 1349379.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 777.6,
-     "v": 56061789
-    },
     {
      "d": "2026-07-21",
      "c": 761.45,
@@ -915,6 +910,11 @@
      "d": "2026-11-27",
      "c": 857.25,
      "v": 32950848
+    },
+    {
+     "d": "2026-11-30",
+     "c": 874.3,
+     "v": 42359406
     }
    ]
   },
@@ -922,13 +922,8 @@
    "symbol": "BAJFINANCE",
    "name": "Bajaj Finance",
    "sector": "NBFC",
-   "mcap_cr": 684731.0,
+   "mcap_cr": 693867.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 1064.0,
-     "v": 9348760
-    },
     {
      "d": "2026-07-21",
      "c": 1069.2,
@@ -1373,6 +1368,11 @@
      "d": "2026-11-27",
      "c": 1080.0,
      "v": 6877133
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1097.45,
+     "v": 9686162
     }
    ]
   },
@@ -1380,13 +1380,8 @@
    "symbol": "TCS",
    "name": "TCS",
    "sector": "IT services",
-   "mcap_cr": 930753.0,
+   "mcap_cr": 939862.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 2251.1,
-     "v": 2202693
-    },
     {
      "d": "2026-07-21",
      "c": 2221.1,
@@ -1831,6 +1826,11 @@
      "d": "2026-11-27",
      "c": 2572.5,
      "v": 3272501
+    },
+    {
+     "d": "2026-11-30",
+     "c": 2600.2,
+     "v": 5330436
     }
    ]
   },
@@ -1838,13 +1838,8 @@
    "symbol": "PERSISTENT",
    "name": "Persistent Systems",
    "sector": "IT services",
-   "mcap_cr": 104807.0,
+   "mcap_cr": 106905.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 5188.7,
-     "v": 367933
-    },
     {
      "d": "2026-07-21",
      "c": 5219.0,
@@ -2289,6 +2284,11 @@
      "d": "2026-11-27",
      "c": 6320.0,
      "v": 539979
+    },
+    {
+     "d": "2026-11-30",
+     "c": 6441.5,
+     "v": 778961
     }
    ]
   },
@@ -2296,13 +2296,8 @@
    "symbol": "SUNPHARMA",
    "name": "Sun Pharma",
    "sector": "Pharma",
-   "mcap_cr": 455850.0,
+   "mcap_cr": 472408.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 1956.4,
-     "v": 1676034
-    },
     {
      "d": "2026-07-21",
      "c": 1961.9,
@@ -2747,6 +2742,11 @@
      "d": "2026-11-27",
      "c": 1899.9,
      "v": 1653921
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1970.0,
+     "v": 4753257
     }
    ]
   },
@@ -2754,13 +2754,8 @@
    "symbol": "DIXON",
    "name": "Dixon Technologies",
    "sector": "Electronics mfg",
-   "mcap_cr": 80416.0,
+   "mcap_cr": 79995.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 14589.0,
-     "v": 407451
-    },
     {
      "d": "2026-07-21",
      "c": 14118.0,
@@ -3205,6 +3200,11 @@
      "d": "2026-11-27",
      "c": 13138.0,
      "v": 412746
+    },
+    {
+     "d": "2026-11-30",
+     "c": 13049.0,
+     "v": 206250
     }
    ]
   },
@@ -3212,13 +3212,8 @@
    "symbol": "TITAN",
    "name": "Titan",
    "sector": "Consumer",
-   "mcap_cr": 415067.0,
+   "mcap_cr": 418636.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 4643.4,
-     "v": 274158
-    },
     {
      "d": "2026-07-21",
      "c": 4688.7,
@@ -3663,6 +3658,11 @@
      "d": "2026-11-27",
      "c": 4675.3,
      "v": 1520101
+    },
+    {
+     "d": "2026-11-30",
+     "c": 4715.0,
+     "v": 1463112
     }
    ]
   },
@@ -3670,13 +3670,8 @@
    "symbol": "ASIANPAINT",
    "name": "Asian Paints",
    "sector": "Consumer",
-   "mcap_cr": 242926.0,
+   "mcap_cr": 244255.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 2691.4,
-     "v": 571087
-    },
     {
      "d": "2026-07-21",
      "c": 2692.4,
@@ -4121,6 +4116,11 @@
      "d": "2026-11-27",
      "c": 2532.6,
      "v": 523618
+    },
+    {
+     "d": "2026-11-30",
+     "c": 2546.1,
+     "v": 3355287
     }
    ]
   },
@@ -4128,13 +4128,8 @@
    "symbol": "MARUTI",
    "name": "Maruti Suzuki",
    "sector": "Auto",
-   "mcap_cr": 432775.0,
+   "mcap_cr": 436549.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 13514.0,
-     "v": 517730
-    },
     {
      "d": "2026-07-21",
      "c": 13597.0,
@@ -4579,6 +4574,11 @@
      "d": "2026-11-27",
      "c": 13765.0,
      "v": 392664
+    },
+    {
+     "d": "2026-11-30",
+     "c": 13880.0,
+     "v": 564094
     }
    ]
   },
@@ -4586,13 +4586,8 @@
    "symbol": "LT",
    "name": "Larsen & Toubro",
    "sector": "Infra / EPC",
-   "mcap_cr": 565295.0,
+   "mcap_cr": 577498.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 3838.8,
-     "v": 1450930
-    },
     {
      "d": "2026-07-21",
      "c": 3846.6,
@@ -5037,6 +5032,11 @@
      "d": "2026-11-27",
      "c": 4108.5,
      "v": 998067
+    },
+    {
+     "d": "2026-11-30",
+     "c": 4200.0,
+     "v": 1927707
     }
    ]
   },
@@ -5044,13 +5044,8 @@
    "symbol": "ETERNAL",
    "name": "Eternal (Zomato)",
    "sector": "Internet",
-   "mcap_cr": 350308.0,
+   "mcap_cr": 368857.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 286.95,
-     "v": 16701880
-    },
     {
      "d": "2026-07-21",
      "c": 286.6,
@@ -5495,6 +5490,11 @@
      "d": "2026-11-27",
      "c": 363.0,
      "v": 18960033
+    },
+    {
+     "d": "2026-11-30",
+     "c": 381.8,
+     "v": 31889004
     }
    ]
   },
@@ -5502,13 +5502,8 @@
    "symbol": "TRENT",
    "name": "Trent",
    "sector": "Retail",
-   "mcap_cr": 174527.0,
+   "mcap_cr": 176603.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 2925.9,
-     "v": 1557787
-    },
     {
      "d": "2026-07-21",
      "c": 2894.7,
@@ -5953,6 +5948,11 @@
      "d": "2026-11-27",
      "c": 3273.0,
      "v": 579274
+    },
+    {
+     "d": "2026-11-30",
+     "c": 3309.0,
+     "v": 1290119
     }
    ]
   },
@@ -5960,13 +5960,8 @@
    "symbol": "POLYCAB",
    "name": "Polycab",
    "sector": "Cables",
-   "mcap_cr": 111962.0,
+   "mcap_cr": 114235.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 8885.0,
-     "v": 262460
-    },
     {
      "d": "2026-07-21",
      "c": 8903.5,
@@ -6411,6 +6406,11 @@
      "d": "2026-11-27",
      "c": 7429.0,
      "v": 507320
+    },
+    {
+     "d": "2026-11-30",
+     "c": 7591.0,
+     "v": 320371
     }
    ]
   },
@@ -6418,13 +6418,8 @@
    "symbol": "HAL",
    "name": "Hindustan Aeronautics",
    "sector": "Defence PSU",
-   "mcap_cr": 339336.0,
+   "mcap_cr": 352725.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 4491.0,
-     "v": 344703
-    },
     {
      "d": "2026-07-21",
      "c": 4581.7,
@@ -6869,6 +6864,11 @@
      "d": "2026-11-27",
      "c": 5074.0,
      "v": 2412050
+    },
+    {
+     "d": "2026-11-30",
+     "c": 5274.2,
+     "v": 3082712
     }
    ]
   },
@@ -6876,13 +6876,8 @@
    "symbol": "DEEPAKNTR",
    "name": "Deepak Nitrite",
    "sector": "Chemicals",
-   "mcap_cr": 20991.0,
+   "mcap_cr": 20925.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 1689.7,
-     "v": 78757
-    },
     {
      "d": "2026-07-21",
      "c": 1708.3,
@@ -7327,6 +7322,11 @@
      "d": "2026-11-27",
      "c": 1539.0,
      "v": 158255
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1534.1,
+     "v": 83624
     }
    ]
   },
@@ -7334,13 +7334,8 @@
    "symbol": "COALINDIA",
    "name": "Coal India",
    "sector": "Mining PSU",
-   "mcap_cr": 239638.0,
+   "mcap_cr": 240932.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 429.4,
-     "v": 5363624
-    },
     {
      "d": "2026-07-21",
      "c": 431.25,
@@ -7785,6 +7780,11 @@
      "d": "2026-11-27",
      "c": 388.85,
      "v": 7264118
+    },
+    {
+     "d": "2026-11-30",
+     "c": 390.95,
+     "v": 21490755
     }
    ]
   },
@@ -7792,13 +7792,8 @@
    "symbol": "TATAPOWER",
    "name": "Tata Power",
    "sector": "Utilities",
-   "mcap_cr": 102267.0,
+   "mcap_cr": 103081.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 384.3,
-     "v": 4957842
-    },
     {
      "d": "2026-07-21",
      "c": 381.45,
@@ -8243,6 +8238,11 @@
      "d": "2026-11-27",
      "c": 320.05,
      "v": 7955315
+    },
+    {
+     "d": "2026-11-30",
+     "c": 323.05,
+     "v": 7381315
     }
    ]
   },
@@ -8250,13 +8250,8 @@
    "symbol": "ZYDUSLIFE",
    "name": "Zydus Lifesciences",
    "sector": "",
-   "mcap_cr": 115401.0,
+   "mcap_cr": 117558.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 1149.0,
-     "v": 920664
-    },
     {
      "d": "2026-07-21",
      "c": 1143.1,
@@ -8701,6 +8696,11 @@
      "d": "2026-11-27",
      "c": 1156.9,
      "v": 2547735
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1177.4,
+     "v": 2519835
     }
    ]
   },
@@ -8708,13 +8708,8 @@
    "symbol": "HSCL",
    "name": "Himadri Speciality Chemical",
    "sector": "",
-   "mcap_cr": 27714.0,
+   "mcap_cr": 27474.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 769.9,
-     "v": 18133649
-    },
     {
      "d": "2026-07-21",
      "c": 800.9,
@@ -9159,6 +9154,11 @@
      "d": "2026-11-27",
      "c": 549.25,
      "v": 1219564
+    },
+    {
+     "d": "2026-11-30",
+     "c": 544.5,
+     "v": 766022
     }
    ]
   },
@@ -9166,13 +9166,8 @@
    "symbol": "ZEEMEDIA",
    "name": "Zee Media Corporation",
    "sector": "",
-   "mcap_cr": 449.0,
+   "mcap_cr": 443.0,
    "series": [
-    {
-     "d": "2026-07-20",
-     "c": 8.08,
-     "v": 868787
-    },
     {
      "d": "2026-07-21",
      "c": 8.09,
@@ -9617,6 +9612,11 @@
      "d": "2026-11-27",
      "c": 6.85,
      "v": 291560
+    },
+    {
+     "d": "2026-11-30",
+     "c": 6.8,
+     "v": 373620
     }
    ]
   }
@@ -9773,280 +9773,6 @@
     ],
     "ebitda_margin": 18.4,
     "ebitda_margin_bps_yoy": 782
-   },
-   "tier": "act",
-   "label": "Results"
-  },
-  {
-   "id": "106836523",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "results",
-   "headline": "Q2 FY27: revenue +47% YoY, PAT -45% YoY",
-   "why": null,
-   "score": 94,
-   "reasons": [
-    "PAT -45% YoY"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DIXON_30102026160547_Outcome30102026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Outcome of Board Meeting",
-   "ts": "2026-10-30T20:32:52",
-   "related": [
-    {
-     "id": "106836561",
-     "headline": "Investor Presentation",
-     "subject": "Investor Presentation",
-     "pdf": "https://nsearchives.nseindia.in/corporate/DIXON_30102026161836_OutcomewithPPT30102026.pdf",
-     "ts": "2026-10-30T16:19:57",
-     "category": "results"
-    },
-    {
-     "id": "106837485",
-     "headline": "Link of Recording",
-     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "pdf": "https://nsearchives.nseindia.in/corporate/DIXON_30102026203021_ConferenceCallRecordingIntimation30102026.pdf",
-     "ts": "2026-10-30T20:32:52",
-     "category": "earnings_call"
-    }
-   ],
-   "results": {
-    "symbol": "DIXON",
-    "quarter": "Q2 FY27",
-    "quarter_end": "2026-09-30",
-    "basis": "Consolidated",
-    "kind": "corporate",
-    "source": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1750473_30102026082202_WEB.xml",
-    "derived": [],
-    "metrics": [
-     {
-      "key": "revenue",
-      "label": "Revenue",
-      "value": 21793.64,
-      "qoq": 40.2,
-      "yoy": 46.7,
-      "prev_q": 15547.66,
-      "prev_y": 14855.04
-     },
-     {
-      "key": "ebitda",
-      "label": "EBITDA",
-      "value": 665.55,
-      "qoq": -32.9,
-      "yoy": -37.0,
-      "prev_q": 991.41,
-      "prev_y": 1057.07
-     },
-     {
-      "key": "pbt",
-      "label": "PBT",
-      "value": 529.54,
-      "qoq": -38.4,
-      "yoy": -42.6,
-      "prev_q": 860.34,
-      "prev_y": 922.44
-     },
-     {
-      "key": "pat",
-      "label": "PAT",
-      "value": 410.87,
-      "qoq": -42.8,
-      "yoy": -44.9,
-      "prev_q": 717.83,
-      "prev_y": 745.7
-     }
-    ],
-    "ebitda_margin": 3.1,
-    "ebitda_margin_bps_yoy": -406
-   },
-   "tier": "act",
-   "label": "Results"
-  },
-  {
-   "id": "106837394",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "results",
-   "headline": "Q2 FY27: revenue +29% YoY, PAT +34% YoY",
-   "why": null,
-   "score": 91,
-   "reasons": [
-    "PAT +34% YoY"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193935_SE_30102026_Results.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Outcome of Board Meeting",
-   "ts": "2026-11-01T23:09:22",
-   "related": [
-    {
-     "id": "106837395",
-     "headline": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026; and2. passed an enabling resolution authorising the issuance of listed, secured / unsecured, redeemable non-convertible debentures up to Rs. 15,000 crore, in one or more tranches, on private placement basis",
-     "subject": "Outcome of Board Meeting",
-     "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193952_SE_30102026_Results.pdf",
-     "ts": "2026-10-30T19:40:11",
-     "category": "results"
-    },
-    {
-     "id": "106837406",
-     "headline": "Reports highest ever quarterly revenue at ₹362,268 crore and PAT of ₹29,550 crore for Q2 FY27",
-     "subject": "Press Release",
-     "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026194315_SE_30102026_MR.pdf",
-     "ts": "2026-10-30T19:43:24",
-     "category": "results"
-    },
-    {
-     "id": "106837413",
-     "headline": "Investor Presentation",
-     "subject": "Investor Presentation",
-     "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026194557_SE_30102026_IP.pdf",
-     "ts": "2026-10-30T19:47:12",
-     "category": "results"
-    },
-    {
-     "id": "106838897",
-     "headline": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is attached and also available on the website of the Company",
-     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_01112026230907_SE_01112026.pdf",
-     "ts": "2026-11-01T23:09:22",
-     "category": "earnings_call"
-    },
-    {
-     "id": "106838338",
-     "headline": "Audio recording of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is available on the website of the Company",
-     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_31102026173331_SE_31102026_AR.pdf",
-     "ts": "2026-10-31T17:34:03",
-     "category": "earnings_call"
-    }
-   ],
-   "results": {
-    "symbol": "RELIANCE",
-    "quarter": "Q2 FY27",
-    "quarter_end": "2026-09-30",
-    "basis": "Consolidated",
-    "kind": "corporate",
-    "source": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1750537_30102026093254_WEB.xml",
-    "derived": [],
-    "metrics": [
-     {
-      "key": "revenue",
-      "label": "Revenue",
-      "value": 332861.0,
-      "qoq": 6.7,
-      "yoy": 28.6,
-      "prev_q": 311850.0,
-      "prev_y": 258898.0
-     },
-     {
-      "key": "ebitda",
-      "label": "EBITDA",
-      "value": 62409.0,
-      "qoq": 15.4,
-      "yoy": 23.9,
-      "prev_q": 54067.0,
-      "prev_y": 50367.0
-     },
-     {
-      "key": "pbt",
-      "label": "PBT",
-      "value": 38613.0,
-      "qoq": 26.1,
-      "yoy": 32.6,
-      "prev_q": 30630.0,
-      "prev_y": 29124.0
-     },
-     {
-      "key": "pat",
-      "label": "PAT",
-      "value": 29550.0,
-      "qoq": 27.4,
-      "yoy": 33.8,
-      "prev_q": 23196.0,
-      "prev_y": 22092.0
-     }
-    ],
-    "ebitda_margin": 18.7,
-    "ebitda_margin_bps_yoy": -71
-   },
-   "tier": "act",
-   "label": "Results"
-  },
-  {
-   "id": "106836275",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "results",
-   "headline": "Q2 FY27: revenue +12% YoY, PAT -36% YoY",
-   "why": null,
-   "score": 91,
-   "reasons": [
-    "PAT -36% YoY"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/SUNSEC_30102026141321_BMOutcomeFinancialoct26signed.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Outcome of Board Meeting",
-   "ts": "2026-10-30T20:13:58",
-   "related": [
-    {
-     "id": "106837454",
-     "headline": "Link of Recording",
-     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "pdf": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_30102026201207_IntimationSE20261030_Q2FY27_Call_Recording_Signed.pdf",
-     "ts": "2026-10-30T20:13:58",
-     "category": "earnings_call"
-    }
-   ],
-   "results": {
-    "symbol": "SUNPHARMA",
-    "quarter": "Q2 FY27",
-    "quarter_end": "2026-09-30",
-    "basis": "Consolidated",
-    "kind": "corporate",
-    "source": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1750394_30102026073426_WEB.xml",
-    "derived": [],
-    "metrics": [
-     {
-      "key": "revenue",
-      "label": "Revenue",
-      "value": 16198.71,
-      "qoq": 5.9,
-      "yoy": 11.9,
-      "prev_q": 15299.88,
-      "prev_y": 14478.31
-     },
-     {
-      "key": "ebitda",
-      "label": "EBITDA",
-      "value": 5261.21,
-      "qoq": 2.3,
-      "yoy": 5.3,
-      "prev_q": 5141.29,
-      "prev_y": 4996.97
-     },
-     {
-      "key": "pbt",
-      "label": "PBT",
-      "value": 3159.37,
-      "qoq": -22.9,
-      "yoy": -24.2,
-      "prev_q": 4098.81,
-      "prev_y": 4167.61
-     },
-     {
-      "key": "pat",
-      "label": "PAT",
-      "value": 1995.07,
-      "qoq": -31.2,
-      "yoy": -36.2,
-      "prev_q": 2901.23,
-      "prev_y": 3124.95
-     }
-    ],
-    "ebitda_margin": 32.5,
-    "ebitda_margin_bps_yoy": -203
    },
    "tier": "act",
    "label": "Results"
@@ -10309,7 +10035,7 @@
    "why": "Coal India reduced its shareholding in Mahanadi Coalfields from 100% to 90%, raising funds through IPO.",
    "score": 87,
    "reasons": [
-    "₹9,001 cr ≈ 3.8% of market cap"
+    "₹9,001 cr ≈ 3.7% of market cap"
    ],
    "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_27112026111158_mcl-letter_to_stock_exchage.pdf",
    "people": [],
@@ -10396,7 +10122,7 @@
    "why": "Expands renewable energy infrastructure with 1,800 MW capacity addition over 51 months.",
    "score": 84,
    "reasons": [
-    "₹11,871 cr ≈ 11.6% of market cap"
+    "₹11,871 cr ≈ 11.5% of market cap"
    ],
    "pdf": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026174200_Reg_30_Capacity_Addition_Shirwata.pdf",
    "people": [],
@@ -10511,36 +10237,6 @@
      "category": "management_change"
     }
    ],
-   "tier": "act",
-   "label": "Management"
-  },
-  {
-   "id": "106836531",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "management_change",
-   "headline": "Prithvi Vachani appointed Executive Director for 5 years",
-   "why": "Promoter's son appointed to board executive role, succeeding as Vice President previously.",
-   "score": 73,
-   "reasons": [
-    "top-level role"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DIXON_30102026160939_Outcome30102026.pdf",
-   "people": [
-    {
-     "name": "Mr. Prithvi Vachani",
-     "role": "Executive Director",
-     "change": "appointed",
-     "effective": "30-10-2026",
-     "background": "2017 graduate of Bentley University, Master of Business Administration from London Business School. Previously Vice President at Dixon Technologies.",
-     "previous": "Vice President at Dixon Technologies (India) Limited",
-     "reason": null
-    }
-   ],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Change in Management",
-   "ts": "2026-10-30T16:10:12",
-   "related": [],
    "tier": "act",
    "label": "Management"
   },
@@ -10761,26 +10457,6 @@
    "label": "Management"
   },
   {
-   "id": "106836029",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "litigation",
-   "headline": "The order passed by NCLAT setting aside the order of NCLT Ahmedabad bench dated October 07, 2026",
-   "why": null,
-   "score": 58,
-   "reasons": [
-    "ruling in company's favour"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/POLYCAB_30102026121954_SECIRP30102026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Corporate Insolvency Resolution Process",
-   "ts": "2026-10-30T12:20:09",
-   "related": [],
-   "tier": "glance",
-   "label": "Legal / regulatory"
-  },
-  {
    "id": "106838526",
    "symbol": "ZYDUSLIFE",
    "company": "Zydus Lifesciences Limited",
@@ -10932,6 +10608,34 @@
    "label": "Press release"
   },
   {
+   "id": "106874184",
+   "symbol": "HAL",
+   "company": "Hindustan Aeronautics Limited",
+   "category": "management_change",
+   "headline": "Ajay Kumar Shrivastava ceases to be Director (Engineering and R&D) due to superannuation",
+   "why": null,
+   "score": 41,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/HAL_30112026153745_ChangeInMngt_30112026.pdf",
+   "people": [
+    {
+     "name": "Shri Ajay Kumar Shrivastava",
+     "role": "Director (Engineering and Research & Development)",
+     "change": "retired",
+     "effective": "30th November, 2026",
+     "background": null,
+     "previous": null,
+     "reason": "superannuation"
+    }
+   ],
+   "read_by": "gemini-3.5-flash-lite",
+   "subject": "Change in Director(s)",
+   "ts": "2026-11-30T15:38:00",
+   "related": [],
+   "tier": "glance",
+   "label": "Management"
+  },
+  {
    "id": "106853097",
    "symbol": "LT",
    "company": "Larsen & Toubro Limited",
@@ -10970,24 +10674,6 @@
    "related": [],
    "tier": "glance",
    "label": "Press release"
-  },
-  {
-   "id": "106837717",
-   "symbol": "HSCL",
-   "company": "Himadri Speciality Chemical Limited",
-   "category": "management_change",
-   "headline": "Himadri Speciality Chemical revises list of Senior Management Personnel",
-   "why": "Organizational restructuring alters the reporting of Senior Management Personnel.",
-   "score": 41,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/HSCL_30102026234958_RevisionoflistofSeniorManagementPersonnel.pdf",
-   "people": [],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Change in Management",
-   "ts": "2026-10-30T23:50:10",
-   "related": [],
-   "tier": "glance",
-   "label": "Management"
   },
   {
    "id": "106872067",
@@ -11230,24 +10916,33 @@
    "label": "Earnings call"
   },
   {
-   "id": "106836353",
-   "symbol": "COALINDIA",
-   "company": "Coal India Limited",
-   "category": "results",
-   "headline": "Revised Investor Presentation made by Company on the Unaudited Financial Results of Coal India Limited (Standalone & Consolidated) for the 2nd Quarter and half year ended 30th Sep 26",
+   "id": "106838897",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
+   "category": "earnings_call",
+   "headline": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is attached and also available on the website of the Company",
    "why": null,
    "score": 40,
    "reasons": [
-    "supporting results document"
+    "transcript: feeds research"
    ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_30102026145533_revised_presentation.pdf",
+   "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_01112026230907_SE_01112026.pdf",
    "people": [],
    "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-10-30T14:56:00",
-   "related": [],
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "ts": "2026-11-01T23:09:22",
+   "related": [
+    {
+     "id": "106838338",
+     "headline": "Audio recording of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is available on the website of the Company",
+     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_31102026173331_SE_31102026_AR.pdf",
+     "ts": "2026-10-31T17:34:03",
+     "category": "earnings_call"
+    }
+   ],
    "tier": "glance",
-   "label": "Results"
+   "label": "Earnings call"
   },
   {
    "id": "106870219",
@@ -11550,24 +11245,6 @@
    "label": "Press release"
   },
   {
-   "id": "106835654",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "press_release",
-   "headline": "A press release dated October 30, 2026, titled \"ILUMYA® (tildrakizumab-asmn) approved in the U.S. for the Treatment of Adults with Active Psoriatic Arthritis",
-   "why": null,
-   "score": 32,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/SUNSEC_30102026080437_SE_Intimation_of_Press_Release_ILUMYA_PsA_Approval.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Press Release",
-   "ts": "2026-10-30T08:05:47",
-   "related": [],
-   "tier": "routine",
-   "label": "Press release"
-  },
-  {
    "id": "106870715",
    "symbol": "HDFCBANK",
    "company": "HDFC Bank Limited",
@@ -11596,24 +11273,6 @@
    "related": [],
    "tier": "routine",
    "label": "Management"
-  },
-  {
-   "id": "106837186",
-   "symbol": "DEEPAKNTR",
-   "company": "Deepak Nitrite Limited",
-   "category": "earnings_call",
-   "headline": "Link of Recording",
-   "why": null,
-   "score": 30,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_30102026184526_NSE-CONCALL-AUDIO_RECORDING-882024.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-10-30T18:46:15",
-   "related": [],
-   "tier": "routine",
-   "label": "Earnings call"
   },
   {
    "id": "106868969",
@@ -11820,6 +11479,24 @@
    "related": [],
    "tier": "routine",
    "label": "AGM / EGM"
+  },
+  {
+   "id": "106874408",
+   "symbol": "TRENT",
+   "company": "Trent Limited",
+   "category": "investor_meetings",
+   "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "why": null,
+   "score": 8,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_30112026173423_InvestorAnalystMeeting30112026.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "ts": "2026-11-30T17:36:08",
+   "related": [],
+   "tier": "routine",
+   "label": "Investor meet"
   },
   {
    "id": "106873607",
@@ -12792,6 +12469,42 @@
    "related": [],
    "tier": "routine",
    "label": "Investor meet"
+  },
+  {
+   "id": "106874079",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences Limited",
+   "category": "unclassified",
+   "headline": "Outcome of Board Meeting held on November 30, 2026",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_30112026125522_SEIntimationSinteticaacquisition30112026.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Outcome of Board Meeting",
+   "ts": "2026-11-30T12:58:10",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
+  },
+  {
+   "id": "106874024",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank Limited",
+   "category": "unclassified",
+   "headline": "Allotment of 1194520  Shares",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30112026122539_SELetterESOP30112026.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "ESOP/ESOS/ESPS",
+   "ts": "2026-11-30T12:26:11",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
   },
   {
    "id": "106873526",
@@ -13944,96 +13657,6 @@
    "related": [],
    "tier": "routine",
    "label": "Routine"
-  },
-  {
-   "id": "106836401",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "unclassified",
-   "headline": "Appointment of Statutory Auditors Pursuant to Mandatory Auditor Rotation",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/SUNSEC_30102026151827_BMOutcome30102026_Conclusion.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-10-30T15:18:46",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106836343",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "unclassified",
-   "headline": "Allotment of 2,06,950 securities pursuant to Non Convertible Securities at its meeting held on October 30, 2026",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30102026145301_REG30_Allotment_intimation.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Allotment of Securities",
-   "ts": "2026-10-30T14:53:37",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106836196",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences Limited",
-   "category": "unclassified",
-   "headline": "Copy of Newspaper Publication",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_30102026132831_Newspaperadvertisement30102026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Copy of Newspaper Publication",
-   "ts": "2026-10-30T13:30:52",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106836184",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "unclassified",
-   "headline": "Allotment of 4675598  Shares",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30102026132409_SELetterESOP30102026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "ESOP/ESOS/ESPS",
-   "ts": "2026-10-30T13:24:25",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106836041",
-   "symbol": "COALINDIA",
-   "company": "Coal India Limited",
-   "category": "unclassified",
-   "headline": "Newspaper publication on  Extract of Consolidated Financial Results for the Quarter and Half Year Ended 30.09.2026",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_30102026122406_NP_Q2.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Copy of Newspaper Publication",
-   "ts": "2026-10-30T12:24:35",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
   }
  ],
  "upcoming": [
@@ -14082,11 +13705,13 @@
   ]
  },
  "llm": {
-  "calls": 0,
+  "calls": 1,
   "cached": 0,
-  "in": 0,
-  "out": 0,
-  "models": [],
-  "remembered": 34
+  "in": 1213,
+  "out": 149,
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "remembered": 31
  }
 }
