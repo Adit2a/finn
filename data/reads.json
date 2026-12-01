@@ -1260,5 +1260,54 @@
 ],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-11-30T15:38:00"
+},
+"106874671": {
+"category": "management_change",
+"headline": "Srinivasan Vaidyanathan superannuates as CFO; Puneet Sharma assumes CFO role effective December 1, 2026",
+"why": "CFO transition at HDFC Bank involving 8-year veteran departure and successor assumption.",
+"materiality": 70,
+"amount_cr": null,
+"people": [
+{
+"name": "Srinivasan Vaidyanathan",
+"role": "Chief Financial Officer",
+"change": "retired",
+"effective": "2026-11-30",
+"background": "Served for 8 years at the Bank providing leadership across Finance, Tax, Strategy & M&A, Investor Relations and Corporate Communications.",
+"previous": null,
+"reason": "superannuation"
+},
+{
+"name": "Puneet Sharma",
+"role": "Chief Financial Officer",
+"change": "appointed",
+"effective": "2026-12-01",
+"background": null,
+"previous": "Chief Financial Officer - Designate",
+"reason": null
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-11-30T20:39:12"
+},
+"106874488": {
+"category": "management_change",
+"headline": "Mathan Babu Kasilingam appointed as Group Chief Resilience and Information Security Officer",
+"why": null,
+"materiality": 20,
+"amount_cr": null,
+"people": [
+{
+"name": "Mathan Babu Kasilingam",
+"role": "Group Chief Resilience and Information Security Officer",
+"change": "appointed",
+"effective": "2026-11-30",
+"background": "25+ years of experience in financial services, payments, telecommunications and technology. Previously Chief Technology Security Officer & Data Privacy Officer at Vodafone Idea Limited, and held leadership roles at NPCI and HDFC Bank. Holds a Post Graduate Degree in Cyber Security from MIT, Bachelor of Engineering from Madras University, and is a CISSP.",
+"previous": "Chief Technology Security Officer & Data Privacy Officer at Vodafone Idea Limited",
+"reason": null
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-11-30T18:17:15"
 }
 }
