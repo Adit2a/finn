@@ -1309,5 +1309,55 @@
 ],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-11-30T18:17:15"
+},
+"106875584": {
+"category": "litigation",
+"headline": "Received tax penalty order of Rs. 1.40 crore from Deputy Commissioner of State Tax, Jamnagar",
+"why": "Company faces a tax penalty of Rs. 1.40 crore for incorrect availment of input tax credit.",
+"materiality": 30,
+"amount_cr": 1.4,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-01T16:23:50"
+},
+"106875511": {
+"category": "management_change",
+"headline": "S. Damodharan resigns as CEO - API Business & Head - R&D Gx effective November 30, 2026",
+"why": "Departure of senior management heading the API business and R&D Gx operations.",
+"materiality": 40,
+"amount_cr": null,
+"people": [
+{
+"name": "S. Damodharan",
+"role": "CEO – API Business & Head – R&D Gx",
+"change": "resigned",
+"effective": "30 November 2026",
+"background": null,
+"previous": null,
+"reason": "personal reasons"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-01T15:46:45"
+},
+"106875135": {
+"category": "press_release",
+"headline": "L&T wins Mega orders from GRSE for construction of two Next Generation Corvettes",
+"why": "Mega order classification denotes a value between 10,000 to 15,000 crore rupees for defence shipbuilding.",
+"materiality": 85,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-01T10:41:09"
+},
+"106875546": {
+"category": "press_release",
+"headline": "Coal India power sector supplies grew 12% to 55.8 million tonnes in November FY27",
+"why": "Power sector coal supplies grew 12% to 55.8 million tonnes and overall supplies rose 9% to 69.2 million tonnes.",
+"materiality": 40,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-01T16:05:23"
 }
 }
