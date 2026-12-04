@@ -1369,5 +1369,64 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-02T11:23:59"
+},
+"106878996": {
+"category": "management_change",
+"headline": "Hindustan Aeronautics Limited announces transfer of two General Managers of Finance",
+"why": null,
+"materiality": 10,
+"amount_cr": null,
+"people": [
+{
+"name": "Santosh Kumar Nayak",
+"role": "General Manager (Finance)",
+"change": "resigned",
+"effective": "2026-12-04",
+"background": null,
+"previous": null,
+"reason": "Transfer"
+},
+{
+"name": "K T Venkatesh",
+"role": "General Manager (Finance)",
+"change": "resigned",
+"effective": "2026-12-04",
+"background": null,
+"previous": null,
+"reason": "Transfer"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-04T17:21:51"
+},
+"106877677": {
+"category": "press_release",
+"headline": "Tata Power Secures 330 MW Energy Storage Capacity Award from SJVN for Bhivpuri Project",
+"why": "Secures 330 MW / 2,640 MWh capacity award and 40-year PSPA for Bhivpuri Pumped Hydro Storage Project.",
+"materiality": 60,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-03T14:14:35"
+},
+"106877668": {
+"category": "press_release",
+"headline": "Tata Power receives LOA from SJVN for 330 MW pumped storage plant",
+"why": "Secures an annual fixed charge of approximately 384 crore rupees over 40 years.",
+"materiality": 75,
+"amount_cr": 384,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-03T13:59:42"
+},
+"106877883": {
+"category": "M&A",
+"headline": "Incorporation of Guangzhou Mayoi International Trading Co., Ltd. as a foreign step-down subsidiary in China.",
+"why": "Expands global business operations through a new wholly owned step-down subsidiary with registered capital of RMB 200,000.",
+"materiality": 30,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-03T17:45:14"
 }
 }
