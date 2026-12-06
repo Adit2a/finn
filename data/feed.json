@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:35:07",
+ "generated_at": "2026-12-06T16:16:29",
  "window_days": 30,
  "holdings": [
   {
@@ -9692,92 +9692,6 @@
    "label": "Results"
   },
   {
-   "id": "106847532",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "results",
-   "headline": "Q2 FY27: revenue +10% YoY, PAT +114% YoY",
-   "why": null,
-   "score": 99,
-   "reasons": [
-    "PAT +114% YoY"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_05112026165028_SEoutcomeQ227.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Outcome of Board Meeting",
-   "ts": "2026-11-05T20:33:40",
-   "related": [
-    {
-     "id": "106847693",
-     "headline": "Investor Presentation",
-     "subject": "Investor Presentation",
-     "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_05112026171559_SEinvestorpreQ227.pdf",
-     "ts": "2026-11-05T17:16:16",
-     "category": "results"
-    },
-    {
-     "id": "106848795",
-     "headline": "Analyst Call Recording",
-     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_05112026203327_SEaudiocallQ227.pdf",
-     "ts": "2026-11-05T20:33:40",
-     "category": "earnings_call"
-    }
-   ],
-   "results": {
-    "symbol": "TITAN",
-    "quarter": "Q2 FY27",
-    "quarter_end": "2026-09-30",
-    "basis": "Consolidated",
-    "kind": "corporate",
-    "source": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1754035_05112026071123_WEB.xml",
-    "derived": [],
-    "metrics": [
-     {
-      "key": "revenue",
-      "label": "Revenue",
-      "value": 20614.0,
-      "qoq": -3.5,
-      "yoy": 10.1,
-      "prev_q": 21356.0,
-      "prev_y": 18725.0
-     },
-     {
-      "key": "ebitda",
-      "label": "EBITDA",
-      "value": 3800.0,
-      "qoq": 25.2,
-      "yoy": 91.2,
-      "prev_q": 3036.0,
-      "prev_y": 1987.0
-     },
-     {
-      "key": "pbt",
-      "label": "PBT",
-      "value": 3001.0,
-      "qoq": 23.7,
-      "yoy": 97.3,
-      "prev_q": 2427.0,
-      "prev_y": 1521.0
-     },
-     {
-      "key": "pat",
-      "label": "PAT",
-      "value": 2392.73,
-      "qoq": 34.6,
-      "yoy": 113.6,
-      "prev_q": 1777.0,
-      "prev_y": 1120.0
-     }
-    ],
-    "ebitda_margin": 18.4,
-    "ebitda_margin_bps_yoy": 782
-   },
-   "tier": "act",
-   "label": "Results"
-  },
-  {
    "id": "106855371",
    "symbol": "TATAPOWER",
    "company": "Tata Power Company Limited",
@@ -10186,6 +10100,24 @@
    "label": "Management"
   },
   {
+   "id": "106879676",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "M&A",
+   "headline": "Amalgamation/Merger",
+   "why": null,
+   "score": 72,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_05122026191456_Intimation_of_effective_date_Harind_Nova.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Amalgamation/Merger",
+   "ts": "2026-12-05T19:15:12",
+   "related": [],
+   "tier": "act",
+   "label": "M&A"
+  },
+  {
    "id": "106878668",
    "symbol": "ETERNAL",
    "company": "ETERNAL LIMITED",
@@ -10287,36 +10219,6 @@
    ],
    "tier": "act",
    "label": "Fund raise"
-  },
-  {
-   "id": "106848400",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "management_change",
-   "headline": "Noel N. Tata to retire as Non-Executive, Non-Independent Director and Vice-Chairman effective November 12, 2026.",
-   "why": "The Vice-Chairman is retiring from the board, altering the company's senior leadership composition.",
-   "score": 67,
-   "reasons": [
-    "top-level role"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_05112026185140_SENNTata.pdf",
-   "people": [
-    {
-     "name": "Noel N. Tata",
-     "role": "Non-Executive, Non-Independent Director and Vice-Chairman",
-     "change": "retired",
-     "effective": "12th November 2026",
-     "background": null,
-     "previous": null,
-     "reason": "Tata Group Governance Guidelines"
-    }
-   ],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Retirement",
-   "ts": "2026-11-05T18:51:55",
-   "related": [],
-   "tier": "glance",
-   "label": "Management"
   },
   {
    "id": "106863353",
@@ -10838,26 +10740,6 @@
    "label": "Earnings call"
   },
   {
-   "id": "106847469",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "earnings_call",
-   "headline": "Transcript",
-   "why": null,
-   "score": 40,
-   "reasons": [
-    "transcript: feeds research"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-05T16:36:21",
-   "related": [],
-   "tier": "glance",
-   "label": "Earnings call"
-  },
-  {
    "id": "106870219",
    "symbol": "LT",
    "company": "Larsen & Toubro Limited",
@@ -11209,24 +11091,6 @@
    "label": "Press release"
   },
   {
-   "id": "106846325",
-   "symbol": "TATAPOWER",
-   "company": "Tata Power Company Limited",
-   "category": "press_release",
-   "headline": "A press release dated November 05, 2026, titled \"Tata Power Renewables Commissions 300 MW Project for SECI in Karnataka",
-   "why": null,
-   "score": 32,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/KSTPCL_05112026103413_PR.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Press Release",
-   "ts": "2026-11-05T10:34:26",
-   "related": [],
-   "tier": "routine",
-   "label": "Press release"
-  },
-  {
    "id": "106870715",
    "symbol": "HDFCBANK",
    "company": "HDFC Bank Limited",
@@ -11387,6 +11251,24 @@
    "related": [],
    "tier": "routine",
    "label": "AGM / EGM"
+  },
+  {
+   "id": "106879647",
+   "symbol": "POLYCAB",
+   "company": "Polycab India Limited",
+   "category": "investor_meetings",
+   "headline": "Analyst(s)/Investor(s) meet",
+   "why": null,
+   "score": 8,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/POLYCAB_05122026182043_Intimationtostockexchange.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "General Updates",
+   "ts": "2026-12-05T18:23:57",
+   "related": [],
+   "tier": "routine",
+   "label": "Investor meet"
   },
   {
    "id": "106879087",
@@ -12451,78 +12333,6 @@
    "label": "Investor meet"
   },
   {
-   "id": "106848564",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_05112026192606_Investorconference05112026_1.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-05T19:27:24",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106848518",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_05112026191417_Investorconference05112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-05T19:15:31",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106847279",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_05112026155401_IntimationSE20261105_for_Analyst_and_Investor_meeting_Signed.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-05T15:54:14",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106879490",
-   "symbol": "COALINDIA",
-   "company": "Coal India Limited",
-   "category": "unclassified",
-   "headline": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Closure of Coal India Africana Limitada (CIAL) a wholly owned foreign subsidiary of CIL at Mozambique",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_05122026121457_Closure.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Closure of operations",
-   "ts": "2026-12-05T12:16:51",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
    "id": "106879492",
    "symbol": "COALINDIA",
    "company": "Coal India Limited",
@@ -12553,6 +12363,24 @@
    "people": [],
    "read_by": null,
    "subject": "Giving guarantees/indemnity/ becoming a surety for third party",
+   "ts": "2026-12-05T12:16:51",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
+  },
+  {
+   "id": "106879490",
+   "symbol": "COALINDIA",
+   "company": "Coal India Limited",
+   "category": "unclassified",
+   "headline": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Closure of Coal India Africana Limitada (CIAL) a wholly owned foreign subsidiary of CIL at Mozambique",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_05122026121457_Closure.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Closure of operations",
    "ts": "2026-12-05T12:16:51",
    "related": [],
    "tier": "routine",
@@ -13619,114 +13447,6 @@
    "related": [],
    "tier": "routine",
    "label": "Routine"
-  },
-  {
-   "id": "106849153",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "unclassified",
-   "headline": "General Updates",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_05112026233015_PersistentSEOutcomeAllotmentofCPsNovember52026signed.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-11-05T23:30:49",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106848291",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "unclassified",
-   "headline": "Change in Auditors of the company",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_05112026183608_SEappoinmentofstatutoryauditor.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Change in Auditors",
-   "ts": "2026-11-05T18:36:30",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106848217",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "unclassified",
-   "headline": "Redemption of Commercial Paper",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_05112026182331_SECPRedemption05112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-11-05T18:23:47",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106848049",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "unclassified",
-   "headline": "Certificate pursuant to SEBI Circular no. SEBI/HO/DDHS/P/CIR/2021/613 dated August 10, 2021",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_05112026180204_SECPQ2.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-11-05T18:02:26",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106847697",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "unclassified",
-   "headline": "Allotment of 37750 securities pursuant to ESOP/ESPS at its meeting held on November 05, 2026",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DIXON_05112026171618_Reg30ESOPAllotmentNov.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Allotment of Securities",
-   "ts": "2026-11-05T17:16:41",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106846503",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences Limited",
-   "category": "unclassified",
-   "headline": "Copy of Newspaper Publication",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_05112026120755_NewspaperPublication.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Copy of Newspaper Publication",
-   "ts": "2026-11-05T12:09:24",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
   }
  ],
  "upcoming": [
@@ -13780,6 +13500,6 @@
   "in": 0,
   "out": 0,
   "models": [],
-  "remembered": 37
+  "remembered": 36
  }
 }
