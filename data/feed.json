@@ -1,18 +1,13 @@
 {
- "generated_at": "2026-12-06T16:16:29",
+ "generated_at": "2026-12-07T17:28:57",
  "window_days": 30,
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries",
    "sector": "Conglomerate",
-   "mcap_cr": 1815525.0,
+   "mcap_cr": 1812817.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 1280.0,
-     "v": 7163132
-    },
     {
      "d": "2026-07-28",
      "c": 1267.7,
@@ -457,6 +452,11 @@
      "d": "2026-12-04",
      "c": 1341.6,
      "v": 16641669
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1339.0,
+     "v": 19455736
     }
    ]
   },
@@ -464,13 +464,8 @@
    "symbol": "HDFCBANK",
    "name": "HDFC Bank",
    "sector": "Bank",
-   "mcap_cr": 1330653.0,
+   "mcap_cr": 1340603.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 739.55,
-     "v": 29678752
-    },
     {
      "d": "2026-07-28",
      "c": 735.4,
@@ -915,6 +910,11 @@
      "d": "2026-12-04",
      "c": 862.1,
      "v": 31061292
+    },
+    {
+     "d": "2026-12-07",
+     "c": 869.0,
+     "v": 17559555
     }
    ]
   },
@@ -922,13 +922,8 @@
    "symbol": "BAJFINANCE",
    "name": "Bajaj Finance",
    "sector": "NBFC",
-   "mcap_cr": 672887.0,
+   "mcap_cr": 690598.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 1048.3,
-     "v": 7610916
-    },
     {
      "d": "2026-07-28",
      "c": 1048.4,
@@ -1373,6 +1368,11 @@
      "d": "2026-12-04",
      "c": 1060.5,
      "v": 10326512
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1087.9,
+     "v": 6956833
     }
    ]
   },
@@ -1380,13 +1380,8 @@
    "symbol": "TCS",
    "name": "TCS",
    "sector": "IT services",
-   "mcap_cr": 921165.0,
+   "mcap_cr": 964076.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 2295.6,
-     "v": 4007292
-    },
     {
      "d": "2026-07-28",
      "c": 2398.0,
@@ -1831,6 +1826,11 @@
      "d": "2026-12-04",
      "c": 2546.0,
      "v": 3788761
+    },
+    {
+     "d": "2026-12-07",
+     "c": 2664.6,
+     "v": 6549625
     }
    ]
   },
@@ -1838,13 +1838,8 @@
    "symbol": "PERSISTENT",
    "name": "Persistent Systems",
    "sector": "IT services",
-   "mcap_cr": 102154.0,
+   "mcap_cr": 105892.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 5268.2,
-     "v": 557415
-    },
     {
      "d": "2026-07-28",
      "c": 5428.4,
@@ -2289,6 +2284,11 @@
      "d": "2026-12-04",
      "c": 6160.0,
      "v": 267175
+    },
+    {
+     "d": "2026-12-07",
+     "c": 6401.0,
+     "v": 947655
     }
    ]
   },
@@ -2296,13 +2296,8 @@
    "symbol": "SUNPHARMA",
    "name": "Sun Pharma",
    "sector": "Pharma",
-   "mcap_cr": 449251.0,
+   "mcap_cr": 458127.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 1973.7,
-     "v": 5414380
-    },
     {
      "d": "2026-07-28",
      "c": 1976.7,
@@ -2747,6 +2742,11 @@
      "d": "2026-12-04",
      "c": 1872.4,
      "v": 1647145
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1915.0,
+     "v": 1828840
     }
    ]
   },
@@ -2754,13 +2754,8 @@
    "symbol": "DIXON",
    "name": "Dixon Technologies",
    "sector": "Electronics mfg",
-   "mcap_cr": 78255.0,
+   "mcap_cr": 82394.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 13810.0,
-     "v": 205726
-    },
     {
      "d": "2026-07-28",
      "c": 13903.0,
@@ -3205,6 +3200,11 @@
      "d": "2026-12-04",
      "c": 12785.0,
      "v": 625999
+    },
+    {
+     "d": "2026-12-07",
+     "c": 13477.0,
+     "v": 671374
     }
    ]
   },
@@ -3212,13 +3212,8 @@
    "symbol": "TITAN",
    "name": "Titan",
    "sector": "Consumer",
-   "mcap_cr": 406162.0,
+   "mcap_cr": 414364.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 4740.1,
-     "v": 500721
-    },
     {
      "d": "2026-07-28",
      "c": 4849.7,
@@ -3663,6 +3658,11 @@
      "d": "2026-12-04",
      "c": 4575.0,
      "v": 776541
+    },
+    {
+     "d": "2026-12-07",
+     "c": 4668.4,
+     "v": 835856
     }
    ]
   },
@@ -3670,13 +3670,8 @@
    "symbol": "ASIANPAINT",
    "name": "Asian Paints",
    "sector": "Consumer",
-   "mcap_cr": 247118.0,
+   "mcap_cr": 244532.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 2710.2,
-     "v": 715239
-    },
     {
      "d": "2026-07-28",
      "c": 2736.2,
@@ -4121,6 +4116,11 @@
      "d": "2026-12-04",
      "c": 2576.3,
      "v": 535746
+    },
+    {
+     "d": "2026-12-07",
+     "c": 2553.0,
+     "v": 333197
     }
    ]
   },
@@ -4128,13 +4128,8 @@
    "symbol": "MARUTI",
    "name": "Maruti Suzuki",
    "sector": "Auto",
-   "mcap_cr": 425104.0,
+   "mcap_cr": 427463.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 13730.0,
-     "v": 333477
-    },
     {
      "d": "2026-07-28",
      "c": 13802.0,
@@ -4579,6 +4574,11 @@
      "d": "2026-12-04",
      "c": 13521.0,
      "v": 322530
+    },
+    {
+     "d": "2026-12-07",
+     "c": 13591.0,
+     "v": 243544
     }
    ]
   },
@@ -4586,13 +4586,8 @@
    "symbol": "LT",
    "name": "Larsen & Toubro",
    "sector": "Infra / EPC",
-   "mcap_cr": 565598.0,
+   "mcap_cr": 570672.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 3806.0,
-     "v": 1454211
-    },
     {
      "d": "2026-07-28",
      "c": 3832.0,
@@ -5037,6 +5032,11 @@
      "d": "2026-12-04",
      "c": 4110.7,
      "v": 950610
+    },
+    {
+     "d": "2026-12-07",
+     "c": 4150.0,
+     "v": 1028350
     }
    ]
   },
@@ -5044,13 +5044,8 @@
    "symbol": "ETERNAL",
    "name": "Eternal (Zomato)",
    "sector": "Internet",
-   "mcap_cr": 358462.0,
+   "mcap_cr": 366093.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 295.85,
-     "v": 48012383
-    },
     {
      "d": "2026-07-28",
      "c": 308.35,
@@ -5495,6 +5490,11 @@
      "d": "2026-12-04",
      "c": 371.45,
      "v": 9041695
+    },
+    {
+     "d": "2026-12-07",
+     "c": 379.0,
+     "v": 12466975
     }
    ]
   },
@@ -5502,13 +5502,8 @@
    "symbol": "TRENT",
    "name": "Trent",
    "sector": "Retail",
-   "mcap_cr": 178862.0,
+   "mcap_cr": 176791.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 2938.3,
-     "v": 789065
-    },
     {
      "d": "2026-07-28",
      "c": 2930.7,
@@ -5953,6 +5948,11 @@
      "d": "2026-12-04",
      "c": 3354.3,
      "v": 867233
+    },
+    {
+     "d": "2026-12-07",
+     "c": 3321.1,
+     "v": 589345
     }
    ]
   },
@@ -5960,13 +5960,8 @@
    "symbol": "POLYCAB",
    "name": "Polycab",
    "sector": "Cables",
-   "mcap_cr": 110757.0,
+   "mcap_cr": 108080.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 9010.0,
-     "v": 232047
-    },
     {
      "d": "2026-07-28",
      "c": 9121.5,
@@ -6411,6 +6406,11 @@
      "d": "2026-12-04",
      "c": 7349.0,
      "v": 471264
+    },
+    {
+     "d": "2026-12-07",
+     "c": 7309.0,
+     "v": 319045
     }
    ]
   },
@@ -6418,13 +6418,8 @@
    "symbol": "HAL",
    "name": "Hindustan Aeronautics",
    "sector": "Defence PSU",
-   "mcap_cr": 364616.0,
+   "mcap_cr": 364282.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 4619.0,
-     "v": 694103
-    },
     {
      "d": "2026-07-28",
      "c": 4600.1,
@@ -6869,6 +6864,11 @@
      "d": "2026-12-04",
      "c": 5452.0,
      "v": 718275
+    },
+    {
+     "d": "2026-12-07",
+     "c": 5445.0,
+     "v": 673512
     }
    ]
   },
@@ -6876,13 +6876,8 @@
    "symbol": "DEEPAKNTR",
    "name": "Deepak Nitrite",
    "sector": "Chemicals",
-   "mcap_cr": 21774.0,
+   "mcap_cr": 22030.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 1678.9,
-     "v": 95397
-    },
     {
      "d": "2026-07-28",
      "c": 1651.3,
@@ -7327,6 +7322,11 @@
      "d": "2026-12-04",
      "c": 1596.4,
      "v": 189006
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1613.6,
+     "v": 156860
     }
    ]
   },
@@ -7334,13 +7334,8 @@
    "symbol": "COALINDIA",
    "name": "Coal India",
    "sector": "Mining PSU",
-   "mcap_cr": 238806.0,
+   "mcap_cr": 240344.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 427.5,
-     "v": 5241433
-    },
     {
      "d": "2026-07-28",
      "c": 410.15,
@@ -7785,6 +7780,11 @@
      "d": "2026-12-04",
      "c": 387.5,
      "v": 5631573
+    },
+    {
+     "d": "2026-12-07",
+     "c": 390.5,
+     "v": 7834823
     }
    ]
   },
@@ -7792,13 +7792,8 @@
    "symbol": "TATAPOWER",
    "name": "Tata Power",
    "sector": "Utilities",
-   "mcap_cr": 103209.0,
+   "mcap_cr": 105094.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 377.35,
-     "v": 2369047
-    },
     {
      "d": "2026-07-28",
      "c": 371.35,
@@ -8243,6 +8238,11 @@
      "d": "2026-12-04",
      "c": 323.0,
      "v": 4830487
+    },
+    {
+     "d": "2026-12-07",
+     "c": 329.0,
+     "v": 4498244
     }
    ]
   },
@@ -8250,13 +8250,8 @@
    "symbol": "ZYDUSLIFE",
    "name": "Zydus Lifesciences",
    "sector": "",
-   "mcap_cr": 118503.0,
+   "mcap_cr": 119796.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 1108.2,
-     "v": 607249
-    },
     {
      "d": "2026-07-28",
      "c": 1099.2,
@@ -8701,6 +8696,11 @@
      "d": "2026-12-04",
      "c": 1188.0,
      "v": 630921
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1205.0,
+     "v": 1226531
     }
    ]
   },
@@ -8708,13 +8708,8 @@
    "symbol": "HSCL",
    "name": "Himadri Speciality Chemical",
    "sector": "",
-   "mcap_cr": 27224.0,
+   "mcap_cr": 28453.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 790.45,
-     "v": 7101930
-    },
     {
      "d": "2026-07-28",
      "c": 749.65,
@@ -9159,6 +9154,11 @@
      "d": "2026-12-04",
      "c": 539.55,
      "v": 792705
+    },
+    {
+     "d": "2026-12-07",
+     "c": 564.0,
+     "v": 3182900
     }
    ]
   },
@@ -9166,13 +9166,8 @@
    "symbol": "ZEEMEDIA",
    "name": "Zee Media Corporation",
    "sector": "",
-   "mcap_cr": 456.0,
+   "mcap_cr": 463.0,
    "series": [
-    {
-     "d": "2026-07-27",
-     "c": 7.96,
-     "v": 823511
-    },
     {
      "d": "2026-07-28",
      "c": 7.92,
@@ -9617,6 +9612,11 @@
      "d": "2026-12-04",
      "c": 6.95,
      "v": 847210
+    },
+    {
+     "d": "2026-12-07",
+     "c": 7.12,
+     "v": 1690044
     }
    ]
   }
@@ -9687,6 +9687,77 @@
     ],
     "ebitda_margin": 3.1,
     "ebitda_margin_bps_yoy": -721
+   },
+   "tier": "act",
+   "label": "Results"
+  },
+  {
+   "id": "106880014",
+   "symbol": "COALINDIA",
+   "company": "Coal India Limited",
+   "category": "results",
+   "headline": "Q2 FY27: revenue +46% YoY, PAT +54% YoY",
+   "why": null,
+   "score": 97,
+   "reasons": [
+    "PAT +54% YoY"
+   ],
+   "pdf": "-",
+   "people": [],
+   "read_by": null,
+   "subject": "Clarification - Financial Results",
+   "ts": "2026-12-07T11:00:04",
+   "related": [],
+   "results": {
+    "symbol": "COALINDIA",
+    "quarter": "Q2 FY27",
+    "quarter_end": "2026-09-30",
+    "basis": "Consolidated",
+    "kind": "corporate",
+    "source": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1749146_29102026062347_WEB.xml",
+    "derived": [
+     "Q2 FY27"
+    ],
+    "metrics": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 44178.74,
+      "qoq": -4.5,
+      "yoy": 46.4,
+      "prev_q": 46254.8,
+      "prev_y": 30186.7
+     },
+     {
+      "key": "ebitda",
+      "label": "EBITDA",
+      "value": 11152.57,
+      "qoq": -21.0,
+      "yoy": 25.9,
+      "prev_q": 14108.98,
+      "prev_y": 8856.61
+     },
+     {
+      "key": "pbt",
+      "label": "PBT",
+      "value": 8434.29,
+      "qoq": -26.5,
+      "yoy": 42.8,
+      "prev_q": 11479.04,
+      "prev_y": 5905.3
+     },
+     {
+      "key": "pat",
+      "label": "PAT",
+      "value": 6547.43,
+      "qoq": -26.0,
+      "yoy": 53.6,
+      "prev_q": 8849.81,
+      "prev_y": 4262.64
+     }
+    ],
+    "ebitda_margin": 25.2,
+    "ebitda_margin_bps_yoy": -410
    },
    "tier": "act",
    "label": "Results"
@@ -9855,7 +9926,7 @@
    "why": "Coal India reduced its shareholding in Mahanadi Coalfields from 100% to 90%, raising funds through IPO.",
    "score": 87,
    "reasons": [
-    "₹9,001 cr ≈ 3.8% of market cap"
+    "₹9,001 cr ≈ 3.7% of market cap"
    ],
    "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_27112026111158_mcl-letter_to_stock_exchage.pdf",
    "people": [],
@@ -9942,7 +10013,7 @@
    "why": "Expands renewable energy infrastructure with 1,800 MW capacity addition over 51 months.",
    "score": 84,
    "reasons": [
-    "₹11,871 cr ≈ 11.5% of market cap"
+    "₹11,871 cr ≈ 11.3% of market cap"
    ],
    "pdf": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026174200_Reg_30_Capacity_Addition_Shirwata.pdf",
    "people": [],
@@ -10009,54 +10080,6 @@
    "subject": "Appointment",
    "ts": "2026-11-11T19:01:38",
    "related": [],
-   "tier": "act",
-   "label": "Management"
-  },
-  {
-   "id": "106851762",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "management_change",
-   "headline": "Shareholders approve appointment of Mr. Leo Puri as Independent Director for a 5-year term",
-   "why": "Mr. Leo Puri will assume office as Chairman of the Board effective January 23, 2027.",
-   "score": 81,
-   "reasons": [
-    "top-level role"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026220150_SE_intimation_-_Appointment_of_ID.pdf",
-   "people": [
-    {
-     "name": "Mr. Leo Puri",
-     "role": "Independent Director",
-     "change": "appointed",
-     "effective": "2026-09-07",
-     "background": null,
-     "previous": null,
-     "reason": null
-    },
-    {
-     "name": "Mr. R. Seshasayee",
-     "role": "Chairman and Independent Director",
-     "change": "retired",
-     "effective": "2027-01-22",
-     "background": null,
-     "previous": null,
-     "reason": "completion of term"
-    }
-   ],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Change in Director(s)",
-   "ts": "2026-11-06T22:06:58",
-   "related": [
-    {
-     "id": "106851770",
-     "headline": "Shareholders approve appointment of Mr. Leo Puri as Independent Director and future Chairman.",
-     "subject": "Appointment",
-     "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026220521_SE_intimation_-_Appointment_of_ID.pdf",
-     "ts": "2026-11-06T22:06:58",
-     "category": "management_change"
-    }
-   ],
    "tier": "act",
    "label": "Management"
   },
@@ -10440,34 +10463,6 @@
    "label": "Legal / regulatory"
   },
   {
-   "id": "106850382",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "management_change",
-   "headline": "V. N. Srivatsan appointed as Chief Compliance Officer for 3 years",
-   "why": "Changes in senior management personnel, specifically the Chief Compliance Officer, impact regulatory compliance oversight.",
-   "score": 47,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_06112026152141_SE_Intimation-Srivatsan.pdf",
-   "people": [
-    {
-     "name": "V. N. Srivatsan",
-     "role": "Chief Compliance Officer",
-     "change": "appointed",
-     "effective": "2026-11-06",
-     "background": "Approx 34 years overall professional experience, including around 25 years in BFSI and close to 10 years in Compliance and Regulatory Inspection. Holds PG degree in Business Administration from PSG College of Technology and B. Tech from Sri Venkateshwara University.",
-     "previous": "Head – Compliance: Overseas Banking and Subsidiaries & Data Privacy Officer at ICICI Bank Limited",
-     "reason": null
-    }
-   ],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Change in Management",
-   "ts": "2026-11-06T15:21:56",
-   "related": [],
-   "tier": "glance",
-   "label": "Management"
-  },
-  {
    "id": "106877668",
    "symbol": "TATAPOWER",
    "company": "Tata Power Company Limited",
@@ -10503,24 +10498,6 @@
    "read_by": "gemini-3.5-flash-lite",
    "subject": "Bagging/Receiving of orders/contracts",
    "ts": "2026-11-23T09:34:04",
-   "related": [],
-   "tier": "glance",
-   "label": "Press release"
-  },
-  {
-   "id": "106851457",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences Limited",
-   "category": "press_release",
-   "headline": "Zydus presents Phase 2b data showing saroglitazar resolution of MASH without worsening fibrosis",
-   "why": "Saroglitazar achieved 39.1% (4 mg) and 32.4% (2 mg) resolution of steatohepatitis compared to 13.7% for placebo.",
-   "score": 45,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_06112026190130_PressRelease06112026.pdf",
-   "people": [],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Press Release",
-   "ts": "2026-11-06T19:01:47",
    "related": [],
    "tier": "glance",
    "label": "Press release"
@@ -10618,6 +10595,26 @@
    "related": [],
    "tier": "glance",
    "label": "Press release"
+  },
+  {
+   "id": "106880138",
+   "symbol": "BAJFINANCE",
+   "company": "Bajaj Finance Limited",
+   "category": "results",
+   "headline": "Investor Presentation",
+   "why": null,
+   "score": 40,
+   "reasons": [
+    "supporting results document"
+   ],
+   "pdf": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Investor Presentation",
+   "ts": "2026-12-07T12:18:20",
+   "related": [],
+   "tier": "glance",
+   "label": "Results"
   },
   {
    "id": "106872067",
@@ -10872,6 +10869,24 @@
    "ts": "2026-12-01T16:05:23",
    "related": [],
    "tier": "glance",
+   "label": "Press release"
+  },
+  {
+   "id": "106880101",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences Limited",
+   "category": "press_release",
+   "headline": "A press release dated December 07, 2026, titled \"Zydus to acquire global rights to Richter's romiplostim biosimilar, strengthening its global biosimilars portfolio",
+   "why": null,
+   "score": 32,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_07122026115501_PressRelease07122026.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Press Release",
+   "ts": "2026-12-07T12:00:06",
+   "related": [],
+   "tier": "routine",
    "label": "Press release"
   },
   {
@@ -11217,40 +11232,58 @@
    "label": "AGM / EGM"
   },
   {
-   "id": "106851783",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "agm_egm",
-   "headline": "Voting results",
+   "id": "106880392",
+   "symbol": "POLYCAB",
+   "company": "Polycab India Limited",
+   "category": "investor_meetings",
+   "headline": "Analyst(s)/Investor(s) meet",
    "why": null,
-   "score": 14,
+   "score": 8,
    "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/HDFCBANK_06112026222722_SEIntimation_PBResults_06112026.pdf",
+   "pdf": "https://nsearchives.nseindia.in/corporate/POLYCAB_07122026165211_Intimationtostockexchange.pdf",
    "people": [],
    "read_by": null,
-   "subject": "Shareholders meeting",
-   "ts": "2026-11-06T22:27:43",
+   "subject": "General Updates",
+   "ts": "2026-12-07T16:52:22",
    "related": [],
    "tier": "routine",
-   "label": "AGM / EGM"
+   "label": "Investor meet"
   },
   {
-   "id": "106851750",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "agm_egm",
-   "headline": "Please find enclosed the following: 1. Voting results of postal ballot pursuant to Regulation 44(3) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and 2. Scrutinizer s Report dated 6th November 2026 on remote e-Voting pursuant to Section 108 of the Companies Act, 2013 read with the Companies (Management and Administration) Rules, 2014",
+   "id": "106880335",
+   "symbol": "TATAPOWER",
+   "company": "Tata Power Company Limited",
+   "category": "investor_meetings",
+   "headline": "Schedule of meet",
    "why": null,
-   "score": 14,
+   "score": 8,
    "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026214436_SE_intimation_Result_of_Postal_ballot.pdf",
+   "pdf": "https://nsearchives.nseindia.in/corporate/KSTPCL_07122026162949_Intimation_SE_-Institutional_Investors_10_Dec_2026__002_.pdf",
    "people": [],
    "read_by": null,
-   "subject": "Shareholders meeting",
-   "ts": "2026-11-06T21:46:25",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "ts": "2026-12-07T16:30:10",
    "related": [],
    "tier": "routine",
-   "label": "AGM / EGM"
+   "label": "Investor meet"
+  },
+  {
+   "id": "106880313",
+   "symbol": "TRENT",
+   "company": "Trent Limited",
+   "category": "investor_meetings",
+   "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "why": null,
+   "score": 8,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_07122026155938_InvestorAnalystMeeting7122026.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "ts": "2026-12-07T16:08:37",
+   "related": [],
+   "tier": "routine",
+   "label": "Investor meet"
   },
   {
    "id": "106879647",
@@ -12256,78 +12289,6 @@
    "read_by": null,
    "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "ts": "2026-11-09T13:00:58",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106851763",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "investor_meetings",
-   "headline": "Analyst(s)/Investor(s) meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/POLYCAB_06112026220329_Intimationtostockexchange.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-11-06T22:03:41",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106851483",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "investor_meetings",
-   "headline": "Please note that the Company executives will be participating in the Institutional Investors' Meeting - CLSA India Forum, scheduled to be held on November 16, 2026 at Mumbai. It is expected that the meeting with the investors will be on one-on-one basis",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_06112026191022_Pre_CLSA_SE_06112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-06T19:10:58",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106850438",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/PAM_06112026153645_AnalystMeetIntimation06112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-06T15:36:59",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106849393",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "investor_meetings",
-   "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TRENT_06112026103411_Investor_Analyst_Meeting_06112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-06T10:35:35",
    "related": [],
    "tier": "routine",
    "label": "Investor meet"
@@ -13429,36 +13390,9 @@
    "related": [],
    "tier": "routine",
    "label": "Routine"
-  },
-  {
-   "id": "106850807",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "unclassified",
-   "headline": "Newspaper publication for Unaudited financial results for the second quarter and halfyear ended 30th September 2026",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_06112026165556_SEnewspaperadresultQ2-combined.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Copy of Newspaper Publication",
-   "ts": "2026-11-06T16:56:24",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
   }
  ],
- "upcoming": [
-  {
-   "symbol": "BAJFINANCE",
-   "date": "2026-12-07",
-   "kind": "investor_meetings",
-   "title": "Investor meeting",
-   "detail": "Bajaj Finance Limited has informed the Exchange about Schedule of Investor meet to be held on 7 December 2026",
-   "source": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_25112026184120_BSENSE_Intimation_Investor_meet.pdf"
-  }
- ],
+ "upcoming": [],
  "default_portfolio": [
   "RELIANCE",
   "HDFCBANK",
@@ -13500,6 +13434,6 @@
   "in": 0,
   "out": 0,
   "models": [],
-  "remembered": 36
+  "remembered": 32
  }
 }
