@@ -1428,5 +1428,25 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-03T17:45:14"
+},
+"106880793": {
+"category": "management_change",
+"headline": "Senior Management Personnel Rakesh Singh resigns effective February 28, 2027",
+"why": "Departure of senior management personnel.",
+"materiality": 40,
+"amount_cr": null,
+"people": [
+{
+"name": "Rakesh Singh",
+"role": "Senior Management Personnel",
+"change": "resigned",
+"effective": "February 28, 2027",
+"background": null,
+"previous": null,
+"reason": "to pursue other interests"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-07T23:22:07"
 }
 }
