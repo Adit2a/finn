@@ -1458,5 +1458,25 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-08T09:41:35"
+},
+"106882599": {
+"category": "press_release",
+"headline": "HAL signs Rs 650 crore contract for EO/IR systems on 32 ICG Dornier aircraft",
+"why": "Contract involves procurement, installation, and integration of upgraded systems, generating 30,000-35,000 man-hours of work.",
+"materiality": 70,
+"amount_cr": 650,
+"people": [],
+"model": "gemini-3.1-flash-lite",
+"ts": "2026-12-09T15:32:45"
+},
+"106882991": {
+"category": "capex",
+"headline": "Wins order for 975 MW solar project with 2540 MWh BESS for ₹8,000 crore",
+"why": "Secures large-scale renewable energy project in Rajasthan, expanding company's power generation portfolio.",
+"materiality": 85,
+"amount_cr": 8000,
+"people": [],
+"model": "gemini-3.1-flash-lite",
+"ts": "2026-12-09T20:18:54"
 }
 }
