@@ -1478,5 +1478,25 @@
 "people": [],
 "model": "gemini-3.1-flash-lite",
 "ts": "2026-12-09T20:18:54"
+},
+"106885243": {
+"category": "M&A",
+"headline": "Sun Pharma completes acquisition of Organon & Co. for USD 14.00 per share in cash",
+"why": "Expands global reach to 150 countries, creates top 25 global pharma company, and forms wholly owned subsidiary.",
+"materiality": 90,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-11T19:17:48"
+},
+"106884959": {
+"category": "unclassified",
+"headline": "SES ESG Research Private Limited upgrades ESG score to 77.6 for FY 2025-26",
+"why": "ESG score upgrade from 76.6 to 77.6 reflects improved non-financial governance and sustainability metrics.",
+"materiality": 20,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-11T16:34:29"
 }
 }
