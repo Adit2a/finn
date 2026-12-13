@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:44:54",
+ "generated_at": "2026-12-13T22:02:48",
  "window_days": 30,
  "holdings": [
   {
@@ -9781,73 +9781,6 @@
    "label": "Fund raise"
   },
   {
-   "id": "106856505",
-   "symbol": "HAL",
-   "company": "Hindustan Aeronautics Limited",
-   "category": "results",
-   "headline": "Q2 FY27: revenue +15% YoY, PAT +16% YoY",
-   "why": null,
-   "score": 85,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/HAL_12112026132915_IntegratedFinancial_30092026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Outcome of Board Meeting",
-   "ts": "2026-11-12T13:30:14",
-   "related": [],
-   "results": {
-    "symbol": "HAL",
-    "quarter": "Q2 FY27",
-    "quarter_end": "2026-09-30",
-    "basis": "Consolidated",
-    "kind": "corporate",
-    "source": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1756516_12112026033817_WEB.xml",
-    "derived": [],
-    "metrics": [
-     {
-      "key": "revenue",
-      "label": "Revenue",
-      "value": 7613.25,
-      "qoq": 38.0,
-      "yoy": 14.9,
-      "prev_q": 5515.17,
-      "prev_y": 6628.61
-     },
-     {
-      "key": "ebitda",
-      "label": "EBITDA",
-      "value": 2727.77,
-      "qoq": 12.4,
-      "yoy": 11.5,
-      "prev_q": 2427.01,
-      "prev_y": 2445.56
-     },
-     {
-      "key": "pbt",
-      "label": "PBT",
-      "value": 2469.53,
-      "qoq": 16.3,
-      "yoy": 11.3,
-      "prev_q": 2122.72,
-      "prev_y": 2219.64
-     },
-     {
-      "key": "pat",
-      "label": "PAT",
-      "value": 1935.64,
-      "qoq": 21.8,
-      "yoy": 16.0,
-      "prev_q": 1589.66,
-      "prev_y": 1669.05
-     }
-    ],
-    "ebitda_margin": 35.8,
-    "ebitda_margin_bps_yoy": -106
-   },
-   "tier": "act",
-   "label": "Results"
-  },
-  {
    "id": "106882991",
    "symbol": "COALINDIA",
    "company": "Coal India Limited",
@@ -10160,41 +10093,32 @@
    "label": "Legal / regulatory"
   },
   {
-   "id": "106857049",
+   "id": "106858944",
    "symbol": "HDFCBANK",
    "company": "HDFC Bank Limited",
    "category": "management_change",
-   "headline": "RBI approves re-appointment of V. Srinivasa Rangan as Executive Director for 1 year",
-   "why": "Continuity of leadership for the executive director role.",
+   "headline": "V. Srinivasa Rangan re-appointed as Executive Director of HDFC Bank for 1 year",
+   "why": null,
    "score": 63,
    "reasons": [
     "top-level role"
    ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_12112026173223_SE_Intimation-_VSR.pdf",
+   "pdf": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_13112026163422_SE_Intimation-_VSR.pdf",
    "people": [
     {
      "name": "V. Srinivasa Rangan",
      "role": "Whole-time Director (designated as Executive Director)",
      "change": "re-appointed",
      "effective": "November 23, 2026",
-     "background": null,
-     "previous": null,
+     "background": "Aged 66, holds Bachelor of Commerce from University of Delhi and is an Associate of ICAI. Former Executive Director & CFO of HDFC Limited. Serves on boards of Credila Financial Services Limited and HDFC Asset Management Company Limited.",
+     "previous": "Executive Director & CFO of HDFC Limited",
      "reason": null
     }
    ],
    "read_by": "gemini-3.5-flash-lite",
-   "subject": "General Updates",
+   "subject": "Change in Director(s)",
    "ts": "2026-11-13T16:35:23",
-   "related": [
-    {
-     "id": "106858944",
-     "headline": "V. Srinivasa Rangan re-appointed as Executive Director of HDFC Bank for 1 year",
-     "subject": "Change in Director(s)",
-     "pdf": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_13112026163422_SE_Intimation-_VSR.pdf",
-     "ts": "2026-11-13T16:35:23",
-     "category": "management_change"
-    }
-   ],
+   "related": [],
    "tier": "glance",
    "label": "Management"
   },
@@ -12281,78 +12205,6 @@
    "label": "Investor meet"
   },
   {
-   "id": "106857662",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "investor_meetings",
-   "headline": "Please note that the Company executives will be participating in the Institutional Investors' Meeting - JM Financial India Conference, scheduled to be held on November 17, 2026 at Mumbai. It is expected that the meeting with the investors will be on one-on-one basis",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_12112026202324_SE_12112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-12T20:23:38",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106856694",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of Analyst / Institutional Investor Meeting",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_12112026152942_SEintimation_12_Nov_26.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-12T15:30:00",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106856600",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_12112026142725_Analystmeetintimation12112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-12T14:27:53",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106856325",
-   "symbol": "MARUTI",
-   "company": "Maruti Suzuki India Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_12112026115520_Investor_Meeting_17_18_19Nov2026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-12T11:57:20",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
    "id": "106885745",
    "symbol": "MARUTI",
    "company": "Maruti Suzuki India Limited",
@@ -13557,60 +13409,6 @@
    "related": [],
    "tier": "routine",
    "label": "Routine"
-  },
-  {
-   "id": "106857341",
-   "symbol": "TITAN",
-   "company": "Titan Company Limited",
-   "category": "unclassified",
-   "headline": "Redemption of Commercial Paper",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TITAN_12112026184505_SECPRedemption12112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-11-12T18:45:52",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106856607",
-   "symbol": "TATAPOWER",
-   "company": "Tata Power Company Limited",
-   "category": "unclassified",
-   "headline": "Copy of Newspaper Publication pertaining Financial Results for Quarter and half year ended September 30, 2026",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/VPTPCL_12112026143001_new3.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Copy of Newspaper Publication",
-   "ts": "2026-11-12T14:30:56",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106856003",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences Limited",
-   "category": "unclassified",
-   "headline": "General Updates",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_12112026071146_SriLankaJVclosing.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-11-12T07:12:09",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
   }
  ],
  "upcoming": [
@@ -13664,6 +13462,6 @@
   "in": 0,
   "out": 0,
   "models": [],
-  "remembered": 33
+  "remembered": 32
  }
 }
