@@ -1498,5 +1498,54 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-11T16:34:29"
+},
+"106886667": {
+"category": "management_change",
+"headline": "Gourab Roy to retire as Group Head; N. Srinivasan appointed effective January 1, 2027.",
+"why": "Management succession in operations and administration leadership for the bank.",
+"materiality": 35,
+"amount_cr": null,
+"people": [
+{
+"name": "Gourab Roy",
+"role": "Group Head – Operations, ATM and Administration",
+"change": "retired",
+"effective": "2026-12-31",
+"background": null,
+"previous": "Group Head – Operations, ATM and Administration",
+"reason": "superannuation"
+},
+{
+"name": "N. Srinivasan",
+"role": "Group Head – Operations, ATM and Administration",
+"change": "appointed",
+"effective": "2027-01-01",
+"background": "Joined the Bank in 1996. Chartered Accountant, Cost Accountant, and Company Secretary with a gold medal. Started career at Bhilai Steel Plant, Steel Authority of India Limited.",
+"previous": "Group Head – Lending Operations & Transaction Banking Operations",
+"reason": null
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-14T20:06:30"
+},
+"106886671": {
+"category": "fund_raise",
+"headline": "Allotted Non-Convertible Debentures aggregating Rs. 2,275 crores in three series",
+"why": "Raises Rs. 2,275 crores through debt issuance across 24 and 36 month tenures.",
+"materiality": 55,
+"amount_cr": 2275.0,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-14T20:08:59"
+},
+"106886184": {
+"category": "credit_rating",
+"headline": "CFC Finlease assigns ESG rating of 69, Grade B, under Good category",
+"why": "Unsolicited ESG rating assigned by CFC Finlease Private Limited.",
+"materiality": 10,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-14T13:29:42"
 }
 }
