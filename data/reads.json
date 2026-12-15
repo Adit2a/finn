@@ -1547,5 +1547,53 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-14T13:29:42"
+},
+"106887661": {
+"category": "management_change",
+"headline": "HDFC Bank appoints Bharat Anand, Anshula Kant, and Shanti Lal Jain as Independent Directors.",
+"why": "Board additions bring extensive legal, banking, finance, and regulatory expertise to leadership.",
+"materiality": 35,
+"amount_cr": null,
+"people": [
+{
+"name": "Mr. Bharat Anand",
+"role": "Additional (Independent) Director",
+"change": "appointed",
+"effective": "2026-12-16",
+"background": "Corporate and M&A lawyer with over two decades of experience advising boards and financial sponsors. Holds a B.A. in Law from Jesus College, Cambridge University and B.A. (Hons.) in Economics from Hans Raj College, Delhi University.",
+"previous": null,
+"reason": null
+},
+{
+"name": "Mrs. Anshula Kant",
+"role": "Additional (Independent) Director",
+"change": "appointed",
+"effective": "2027-01-01",
+"background": "Banking and finance professional with over four decades of experience. Retired as Managing Director and Chief Financial Officer of the World Bank Group. Held leadership roles at State Bank of India.",
+"previous": "Managing Director and Chief Financial Officer of the World Bank Group",
+"reason": null
+},
+{
+"name": "Mr. Shanti Lal Jain",
+"role": "Independent Director",
+"change": "appointed",
+"effective": "2027-03-20",
+"background": "Banking leader with over 39 years of experience. Served as Managing Director & CEO of Indian Bank and Executive Director of Bank of Baroda. Chartered Accountant and Company Secretary.",
+"previous": "Managing Director & CEO of Indian Bank",
+"reason": null
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-15T17:46:36"
+},
+"106887678": {
+"category": "credit_rating",
+"headline": "S&P assigns BBB+/Stable long-term issuer credit rating to Sun Pharma post-Organon acquisition.",
+"why": "Credit rating assigned following the $11.5 billion acquisition of Organon and associated debt.",
+"materiality": 75,
+"amount_cr": 97850,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-15T17:56:37"
 }
 }
