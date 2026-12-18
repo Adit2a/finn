@@ -1605,5 +1605,15 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-17T08:20:44"
+},
+"106891418": {
+"category": "credit_rating",
+"headline": "Moody's assigns Baa2 rating to Organon following acquisition by Sun Pharma",
+"why": "Sun Pharma completed Organon's acquisition for $11.75 billion enterprise value, repaying all $8.46 billion debt.",
+"materiality": 85,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-18T19:51:08"
 }
 }
