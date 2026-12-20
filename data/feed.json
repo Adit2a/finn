@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:55:33",
+ "generated_at": "2026-12-20T14:10:39",
  "window_days": 30,
  "holdings": [
   {
@@ -2757,11 +2757,6 @@
    "mcap_cr": 79216.0,
    "series": [
     {
-     "d": "2026-08-07",
-     "c": 14200.0,
-     "v": 192713
-    },
-    {
      "d": "2026-08-10",
      "c": 14115.0,
      "v": 276636
@@ -3205,6 +3200,11 @@
      "d": "2026-12-17",
      "c": 12680.0,
      "v": 241608
+    },
+    {
+     "d": "2026-12-18",
+     "c": 12942.0,
+     "v": 329526
     }
    ]
   },
@@ -5963,11 +5963,6 @@
    "mcap_cr": 110576.0,
    "series": [
     {
-     "d": "2026-08-07",
-     "c": 9218.0,
-     "v": 197996
-    },
-    {
      "d": "2026-08-10",
      "c": 9275.0,
      "v": 174445
@@ -6411,6 +6406,11 @@
      "d": "2026-12-17",
      "c": 7431.5,
      "v": 218193
+    },
+    {
+     "d": "2026-12-18",
+     "c": 7337.0,
+     "v": 254698
     }
    ]
   },
@@ -6879,11 +6879,6 @@
    "mcap_cr": 22458.0,
    "series": [
     {
-     "d": "2026-08-07",
-     "c": 1796.5,
-     "v": 1628102
-    },
-    {
      "d": "2026-08-10",
      "c": 1779.2,
      "v": 924478
@@ -7327,6 +7322,11 @@
      "d": "2026-12-17",
      "c": 1620.5,
      "v": 177517
+    },
+    {
+     "d": "2026-12-18",
+     "c": 1646.6,
+     "v": 208118
     }
    ]
   },
@@ -9169,11 +9169,6 @@
    "mcap_cr": 422.0,
    "series": [
     {
-     "d": "2026-08-07",
-     "c": 7.21,
-     "v": 2670834
-    },
-    {
      "d": "2026-08-10",
      "c": 6.9,
      "v": 2633058
@@ -9617,6 +9612,11 @@
      "d": "2026-12-17",
      "c": 6.56,
      "v": 1159651
+    },
+    {
+     "d": "2026-12-18",
+     "c": 6.44,
+     "v": 413024
     }
    ]
   }
@@ -11211,24 +11211,6 @@
    "label": "Credit rating"
   },
   {
-   "id": "106866269",
-   "symbol": "COALINDIA",
-   "company": "Coal India Limited",
-   "category": "unclassified",
-   "headline": "Coal India declared L2 bidder by Ministry of Heavy Industries for Sintered Rare Earth Permanent Magnet",
-   "why": "Coal India as lead consortium member received LoI for setting up a 1200 TPA manufacturing facility.",
-   "score": 18,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_19112026163735_magnet.pdf",
-   "people": [],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Bagging/Receiving of orders/contracts",
-   "ts": "2026-11-19T16:37:46",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
    "id": "106886184",
    "symbol": "LT",
    "company": "Larsen & Toubro Limited",
@@ -12306,24 +12288,6 @@
    "read_by": null,
    "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "ts": "2026-11-20T12:13:59",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106866520",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "investor_meetings",
-   "headline": "This is further to the disclosure dated November 13, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Morgan Stanley 25th Annual Asia-Pacific Summit and no unpublished price sensitive information was shared/discussed in the said one-on-one meeting",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/kavinavora_19112026183441_SE_19112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Updates",
-   "ts": "2026-11-19T18:35:25",
    "related": [],
    "tier": "routine",
    "label": "Investor meet"
@@ -13623,42 +13587,6 @@
    "related": [],
    "tier": "routine",
    "label": "Routine"
-  },
-  {
-   "id": "106866374",
-   "symbol": "TCS",
-   "company": "Tata Consultancy Services Limited",
-   "category": "unclassified",
-   "headline": "Copy of Newspaper Publication regarding the IEPF Statutory Reminder letters for Third Interim Dividend 2019-20",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_19112026174056_SEInt19112026_v1.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Copy of Newspaper Publication",
-   "ts": "2026-11-19T17:41:20",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106866359",
-   "symbol": "TCS",
-   "company": "Tata Consultancy Services Limited",
-   "category": "unclassified",
-   "headline": "Copy of Newspaper Publication regarding the opening of another special window for re-lodgement of transfer request of physical shares",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_19112026173306_SE_Intimation_19112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Copy of Newspaper Publication",
-   "ts": "2026-11-19T17:34:02",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
   }
  ],
  "upcoming": [],
@@ -13703,6 +13631,6 @@
   "in": 0,
   "out": 0,
   "models": [],
-  "remembered": 35
+  "remembered": 34
  }
 }
