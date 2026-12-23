@@ -1684,5 +1684,15 @@
 ],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-22T16:50:40"
+},
+"106895914": {
+"category": "unclassified",
+"headline": "SES ESG Research assigns ESG rating of 69.5 for financial year 2026",
+"why": "ESG rating provides external assessment of the company's environmental, social, and governance performance.",
+"materiality": 15,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-23T19:51:09"
 }
 }
