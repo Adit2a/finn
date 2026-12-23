@@ -1635,5 +1635,54 @@
 ],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-21T15:04:39"
+},
+"106894453": {
+"category": "credit_rating",
+"headline": "India Ratings reaffirms IND AAA/Stable and IND A1+ ratings for bank loan facilities and Commercial Paper",
+"why": null,
+"materiality": 10,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-22T21:35:01"
+},
+"106894158": {
+"category": "M&A",
+"headline": "Acquires remaining 49% stake in L&T-MHI Power Boilers and Turbines for ₹661.50 cr",
+"why": "Consolidates ownership to 100% in two key power equipment subsidiaries, enhancing operational flexibility and domestic manufacturing.",
+"materiality": 75,
+"amount_cr": 661.5,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-22T17:16:48"
+},
+"106894099": {
+"category": "management_change",
+"headline": "Appoints Sanoj Kumar Jha as Part-Time Official Director, replacing Rupinder Brar",
+"why": "Changes in government nominee directors on the board of Coal India Limited.",
+"materiality": 30,
+"amount_cr": null,
+"people": [
+{
+"name": "Sanoj Kumar Jha",
+"role": "Part-Time Official Director",
+"change": "appointed",
+"effective": "22.12.2026",
+"background": "Additional Secretary, Ministry of Coal, Govt. of India. Holds a Bachelor of Science (Honours) degree in Physics from University of Delhi, Master of Science in Public Policy and Management from King’s College London and Advanced Management Programme in Public Policy from the Indian School of Business.",
+"previous": "Additional Secretary, Ministry of Coal",
+"reason": null
+},
+{
+"name": "Rupinder Brar",
+"role": "Part-Time Official Director",
+"change": "resigned",
+"effective": "22.12.2026",
+"background": null,
+"previous": "Ex-Additional Secretary, MoC",
+"reason": "Cessation as Part time Official Director"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-22T16:50:40"
 }
 }
