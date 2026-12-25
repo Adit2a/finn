@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:16:39",
+ "generated_at": "2026-12-25T14:54:47",
  "window_days": 30,
  "holdings": [
   {
@@ -456,7 +456,7 @@
     {
      "d": "2026-12-24",
      "c": 1228.8,
-     "v": 9095754
+     "v": 8846107
     }
    ]
   },
@@ -914,7 +914,7 @@
     {
      "d": "2026-12-24",
      "c": 859.8,
-     "v": 16027034
+     "v": 15537659
     }
    ]
   },
@@ -1372,7 +1372,7 @@
     {
      "d": "2026-12-24",
      "c": 1075.0,
-     "v": 3315962
+     "v": 3203131
     }
    ]
   },
@@ -1830,7 +1830,7 @@
     {
      "d": "2026-12-24",
      "c": 2474.9,
-     "v": 2066077
+     "v": 2006973
     }
    ]
   },
@@ -2288,7 +2288,7 @@
     {
      "d": "2026-12-24",
      "c": 6035.0,
-     "v": 277673
+     "v": 273995
     }
    ]
   },
@@ -2746,7 +2746,7 @@
     {
      "d": "2026-12-24",
      "c": 2130.5,
-     "v": 1196415
+     "v": 1163659
     }
    ]
   },
@@ -3204,7 +3204,7 @@
     {
      "d": "2026-12-24",
      "c": 12384.0,
-     "v": 325945
+     "v": 324311
     }
    ]
   },
@@ -3662,7 +3662,7 @@
     {
      "d": "2026-12-24",
      "c": 4776.0,
-     "v": 362271
+     "v": 348935
     }
    ]
   },
@@ -4120,7 +4120,7 @@
     {
      "d": "2026-12-24",
      "c": 2470.0,
-     "v": 271302
+     "v": 271326
     }
    ]
   },
@@ -4578,7 +4578,7 @@
     {
      "d": "2026-12-24",
      "c": 13231.0,
-     "v": 262422
+     "v": 256444
     }
    ]
   },
@@ -5036,7 +5036,7 @@
     {
      "d": "2026-12-24",
      "c": 4220.0,
-     "v": 1031417
+     "v": 1007074
     }
    ]
   },
@@ -5494,7 +5494,7 @@
     {
      "d": "2026-12-24",
      "c": 407.15,
-     "v": 11288274
+     "v": 11092920
     }
    ]
   },
@@ -5952,7 +5952,7 @@
     {
      "d": "2026-12-24",
      "c": 3211.0,
-     "v": 669609
+     "v": 654253
     }
    ]
   },
@@ -6410,7 +6410,7 @@
     {
      "d": "2026-12-24",
      "c": 7085.0,
-     "v": 228649
+     "v": 226807
     }
    ]
   },
@@ -6868,7 +6868,7 @@
     {
      "d": "2026-12-24",
      "c": 5678.0,
-     "v": 662026
+     "v": 655329
     }
    ]
   },
@@ -7326,7 +7326,7 @@
     {
      "d": "2026-12-24",
      "c": 1570.1,
-     "v": 102138
+     "v": 102139
     }
    ]
   },
@@ -7784,7 +7784,7 @@
     {
      "d": "2026-12-24",
      "c": 383.0,
-     "v": 3817101
+     "v": 3730560
     }
    ]
   },
@@ -8242,7 +8242,7 @@
     {
      "d": "2026-12-24",
      "c": 316.9,
-     "v": 3641309
+     "v": 3578778
     }
    ]
   },
@@ -8700,7 +8700,7 @@
     {
      "d": "2026-12-24",
      "c": 1310.2,
-     "v": 293507
+     "v": 284757
     }
    ]
   },
@@ -9158,7 +9158,7 @@
     {
      "d": "2026-12-24",
      "c": 551.35,
-     "v": 370824
+     "v": 370946
     }
    ]
   },
@@ -10169,22 +10169,24 @@
    "label": "Management"
   },
   {
-   "id": "106869451",
-   "symbol": "COALINDIA",
-   "company": "Coal India Limited",
-   "category": "M&A",
-   "headline": "Disclosure under Regulation 30 of Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015 ( ListingRegulations )   Initial public o&#64256;ering ( IPO ) of equity shares of face value &#8377; 2 each( Equity Shares ) of Mahanadi Coalfield Limited, a subsidiary of Coal India Limited( Company )- Filing of Prospectus with RoC by MCL",
-   "why": null,
-   "score": 72,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_24112026070916_MCL-Prospectus.pdf",
+   "id": "106898135",
+   "symbol": "ETERNAL",
+   "company": "ETERNAL LIMITED",
+   "category": "litigation",
+   "headline": "Eternal Limited receives tax demand of INR 98.51 crore from Deputy Commissioner of State Tax, Pune",
+   "why": "GST demand order of INR 50.51 crore plus interest and penalty for the period April 2022 to March 2023.",
+   "score": 63,
+   "reasons": [
+    "₹99 cr, small vs size (0.03% of m-cap)"
+   ],
+   "pdf": "https://nsearchives.nseindia.in/corporate/ZOMATO_25122026102247_EternaltaxDec2026signed.pdf",
    "people": [],
-   "read_by": null,
+   "read_by": "gemini-3.5-flash-lite",
    "subject": "General Updates",
-   "ts": "2026-11-24T07:09:30",
+   "ts": "2026-12-25T10:24:57",
    "related": [],
-   "tier": "act",
-   "label": "M&A"
+   "tier": "glance",
+   "label": "Legal / regulatory"
   },
   {
    "id": "106877883",
@@ -10729,36 +10731,6 @@
    "read_by": "gemini-3.5-flash-lite",
    "subject": "Change in Management",
    "ts": "2026-12-04T17:21:51",
-   "related": [],
-   "tier": "glance",
-   "label": "Management"
-  },
-  {
-   "id": "106869612",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "management_change",
-   "headline": "Appointed Ms. Aruna Jayanthi as Non-Executive and Independent Director",
-   "why": "Appointment of independent director to the board for a five-year term.",
-   "score": 36,
-   "reasons": [
-    "board seat, not management"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DIXON_24112026150148_Reg30DisclosureArunaJayanthi24112026.pdf",
-   "people": [
-    {
-     "name": "Aruna Jayanthi",
-     "role": "Non-Executive and Independent Director",
-     "change": "appointed",
-     "effective": "2026-11-24",
-     "background": "Holds a Master’s degree in Management Studies in Finance from Narsee Monjee Institute of Management Studies. Held global leadership positions at Capgemini including leading business in Canada and Latin America, CEO Capgemini India, CEO Business Services.",
-     "previous": "Led Capgemini’s business in Canada and Latin America",
-     "reason": null
-    }
-   ],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Appointment",
-   "ts": "2026-11-24T15:04:54",
    "related": [],
    "tier": "glance",
    "label": "Management"
@@ -12150,94 +12122,22 @@
    "label": "Investor meet"
   },
   {
-   "id": "106869922",
-   "symbol": "HSCL",
-   "company": "Himadri Speciality Chemical Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
+   "id": "106898225",
+   "symbol": "TATAPOWER",
+   "company": "Tata Power Company Limited",
+   "category": "unclassified",
+   "headline": "General Updates",
    "why": null,
-   "score": 8,
+   "score": 4,
    "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/HSCL_24112026214924_ScheduleofAnalyst24112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-24T21:50:28",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106869921",
-   "symbol": "HSCL",
-   "company": "Himadri Speciality Chemical Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/HSCL_24112026214810_ScheduleofAnalyst24112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-24T21:50:28",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106869755",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/PAM_24112026173302_Intimation24112026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-24T17:33:26",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106869583",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints Limited",
-   "category": "investor_meetings",
-   "headline": "This is to inform you that the management representatives would be meeting the members of the Promoter(s) & Promoter(s) Group on Friday, 27th November 2026, 4.00 pm (IST) onwards in Mumbai, to brief them on the performance of the Company for the quarter and half year ended 30th September 2026",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_24112026142403_SEINTIMATIONPROMOTERMEETNOV2026signed.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-11-24T14:24:16",
-   "related": [],
-   "tier": "routine",
-   "label": "Investor meet"
-  },
-  {
-   "id": "106869480",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "investor_meetings",
-   "headline": "Analyst(s)/Investor(s) meet",
-   "why": null,
-   "score": 8,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/POLYCAB_24112026104607_Intimationtostockexchange.pdf",
+   "pdf": "https://nsearchives.nseindia.in/corporate/KSTPCL_25122026121439_Reg_30_-_Update.pdf",
    "people": [],
    "read_by": null,
    "subject": "General Updates",
-   "ts": "2026-11-24T10:46:47",
+   "ts": "2026-12-25T12:15:14",
    "related": [],
    "tier": "routine",
-   "label": "Investor meet"
+   "label": "Routine"
   },
   {
    "id": "106897916",
@@ -13732,24 +13632,6 @@
    "related": [],
    "tier": "routine",
    "label": "Routine"
-  },
-  {
-   "id": "106869503",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences Limited",
-   "category": "unclassified",
-   "headline": "General Updates",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_24112026112754_IncorporationWOSAustralia.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-11-24T11:29:17",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
   }
  ],
  "upcoming": [
@@ -13814,11 +13696,13 @@
   ]
  },
  "llm": {
-  "calls": 0,
+  "calls": 1,
   "cached": 0,
-  "in": 0,
-  "out": 0,
-  "models": [],
-  "remembered": 34
+  "in": 1499,
+  "out": 104,
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "remembered": 33
  }
 }
