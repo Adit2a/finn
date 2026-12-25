@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:54:47",
+ "generated_at": "2026-12-25T23:17:46",
  "window_days": 30,
  "holdings": [
   {
@@ -10169,6 +10169,24 @@
    "label": "Management"
   },
   {
+   "id": "106898375",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "litigation",
+   "headline": "An Order passed under Sections 73 and 122 of both, the Central Goods and Services Tax Act, 2017, Integrated Goods and Services Tax Act, 2017 and the corresponding provisions of the Punjab Goods and Services Tax Act, 2017 ( Acts ) for FY 2022-23 confirming demand of tax amounting to Rs. 4,79,19,948/- alongwith applicable interest and penalty of Rs. 47,91,995/-",
+   "why": null,
+   "score": 66,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Action(s) taken or orders passed",
+   "ts": "2026-12-25T15:22:13",
+   "related": [],
+   "tier": "glance",
+   "label": "Legal / regulatory"
+  },
+  {
    "id": "106898135",
    "symbol": "ETERNAL",
    "company": "ETERNAL LIMITED",
@@ -13696,13 +13714,11 @@
   ]
  },
  "llm": {
-  "calls": 1,
+  "calls": 0,
   "cached": 0,
-  "in": 1499,
-  "out": 104,
-  "models": [
-   "gemini-3.5-flash-lite"
-  ],
-  "remembered": 33
+  "in": 0,
+  "out": 0,
+  "models": [],
+  "remembered": 34
  }
 }
