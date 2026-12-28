@@ -1704,5 +1704,25 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-25T10:24:57"
+},
+"106899830": {
+"category": "management_change",
+"headline": "Ms. Avani Davda re-appointed as Independent Director for second 5-year term from December 28, 2026",
+"why": null,
+"materiality": 20,
+"amount_cr": null,
+"people": [
+{
+"name": "Ms. Avani Davda",
+"role": "Non-Executive Independent Director",
+"change": "re-appointed",
+"effective": "December 28, 2026",
+"background": "Holds a bachelor's degree in commerce with Honours in Advertising and Media and a Master of Management Studies from the University of Mumbai. Has over two decades of experience across the consumer, retail and hospitality sectors.",
+"previous": null,
+"reason": null
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-28T13:37:33"
 }
 }
