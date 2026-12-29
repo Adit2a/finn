@@ -1724,5 +1724,55 @@
 ],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-28T13:37:33"
+},
+"106903009": {
+"category": "litigation",
+"headline": "Received GST demand order of INR 15.44 crore plus penalty of INR 15.44 crore",
+"why": "Involves tax demand and penalty of INR 30.88 crore total from CGST Gurugram Commissionerate.",
+"materiality": 70,
+"amount_cr": 30.88,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-29T19:24:49"
+},
+"106902203": {
+"category": "management_change",
+"headline": "Sandip Barman, General Manager (MS) at Hindustan Aeronautics, retires effective December 31, 2026",
+"why": null,
+"materiality": 10,
+"amount_cr": null,
+"people": [
+{
+"name": "Shri Sandip Barman",
+"role": "General Manager (MS)",
+"change": "retired",
+"effective": "31.12.2026",
+"background": null,
+"previous": null,
+"reason": "Superannuation"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-29T15:27:42"
+},
+"106902657": {
+"category": "management_change",
+"headline": "Shri Anand relinquished charge as Executive Director (Production) of Coal India Limited effective 29.12.2026",
+"why": "Shri Anand relinquished charge to assume the role of Director (Technical) at Mahanadi Coalfields Limited.",
+"materiality": 30,
+"amount_cr": null,
+"people": [
+{
+"name": "Shri Anand",
+"role": "Executive Director (Production)",
+"change": "resigned",
+"effective": "29.12.2026",
+"background": null,
+"previous": "Executive Director (Production), Coal India Limited",
+"reason": "Appointment as Director (Technical) in Mahanadi Coalfields Limited"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-29T17:22:43"
 }
 }
