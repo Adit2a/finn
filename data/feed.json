@@ -1,23 +1,13 @@
 {
- "generated_at": "2026-12-29T03:05:18",
+ "generated_at": "2026-12-29T15:25:41",
  "window_days": 30,
  "holdings": [
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries",
    "sector": "Conglomerate",
-   "mcap_cr": 1665043.0,
+   "mcap_cr": 1646368.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 1310.0,
-     "v": 10497358
-    },
-    {
-     "d": "2026-08-17",
-     "c": 1316.0,
-     "v": 13383867
-    },
     {
      "d": "2026-08-18",
      "c": 1322.0,
@@ -457,6 +447,16 @@
      "d": "2026-12-24",
      "c": 1228.8,
      "v": 8846107
+    },
+    {
+     "d": "2026-12-28",
+     "c": 1230.4,
+     "v": 7298496
+    },
+    {
+     "d": "2026-12-29",
+     "c": 1217.5,
+     "v": 9099386
     }
    ]
   },
@@ -464,18 +464,8 @@
    "symbol": "HDFCBANK",
    "name": "HDFC Bank",
    "sector": "Bank",
-   "mcap_cr": 1323762.0,
+   "mcap_cr": 1307785.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 727.0,
-     "v": 20364131
-    },
-    {
-     "d": "2026-08-17",
-     "c": 729.0,
-     "v": 14823722
-    },
     {
      "d": "2026-08-18",
      "c": 723.0,
@@ -915,6 +905,16 @@
      "d": "2026-12-24",
      "c": 859.8,
      "v": 15537659
+    },
+    {
+     "d": "2026-12-28",
+     "c": 857.55,
+     "v": 15191390
+    },
+    {
+     "d": "2026-12-29",
+     "c": 848.9,
+     "v": 22611101
     }
    ]
   },
@@ -922,18 +922,8 @@
    "symbol": "BAJFINANCE",
    "name": "Bajaj Finance",
    "sector": "NBFC",
-   "mcap_cr": 691415.0,
+   "mcap_cr": 685260.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 1087.0,
-     "v": 4225781
-    },
-    {
-     "d": "2026-08-17",
-     "c": 1089.3,
-     "v": 2295675
-    },
     {
      "d": "2026-08-18",
      "c": 1094.3,
@@ -1373,6 +1363,16 @@
      "d": "2026-12-24",
      "c": 1075.0,
      "v": 3203131
+    },
+    {
+     "d": "2026-12-28",
+     "c": 1089.7,
+     "v": 2457340
+    },
+    {
+     "d": "2026-12-29",
+     "c": 1083.1,
+     "v": 2811720
     }
    ]
   },
@@ -1380,18 +1380,8 @@
    "symbol": "TCS",
    "name": "TCS",
    "sector": "IT services",
-   "mcap_cr": 901772.0,
+   "mcap_cr": 887336.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 2361.0,
-     "v": 2232160
-    },
-    {
-     "d": "2026-08-17",
-     "c": 2313.2,
-     "v": 2237636
-    },
     {
      "d": "2026-08-18",
      "c": 2280.0,
@@ -1831,6 +1821,16 @@
      "d": "2026-12-24",
      "c": 2474.9,
      "v": 2006973
+    },
+    {
+     "d": "2026-12-28",
+     "c": 2492.4,
+     "v": 1247707
+    },
+    {
+     "d": "2026-12-29",
+     "c": 2457.9,
+     "v": 2179976
     }
    ]
   },
@@ -1838,18 +1838,8 @@
    "symbol": "PERSISTENT",
    "name": "Persistent Systems",
    "sector": "IT services",
-   "mcap_cr": 101291.0,
+   "mcap_cr": 100375.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 5580.0,
-     "v": 633514
-    },
-    {
-     "d": "2026-08-17",
-     "c": 5570.0,
-     "v": 398938
-    },
     {
      "d": "2026-08-18",
      "c": 5442.5,
@@ -2289,6 +2279,16 @@
      "d": "2026-12-24",
      "c": 6035.0,
      "v": 273995
+    },
+    {
+     "d": "2026-12-28",
+     "c": 6108.0,
+     "v": 199883
+    },
+    {
+     "d": "2026-12-29",
+     "c": 6044.0,
+     "v": 126186
     }
    ]
   },
@@ -2296,18 +2296,8 @@
    "symbol": "SUNPHARMA",
    "name": "Sun Pharma",
    "sector": "Pharma",
-   "mcap_cr": 515617.0,
+   "mcap_cr": 516985.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 1930.0,
-     "v": 881282
-    },
-    {
-     "d": "2026-08-17",
-     "c": 1882.0,
-     "v": 1893086
-    },
     {
      "d": "2026-08-18",
      "c": 1875.1,
@@ -2747,6 +2737,16 @@
      "d": "2026-12-24",
      "c": 2130.5,
      "v": 1163659
+    },
+    {
+     "d": "2026-12-28",
+     "c": 2149.0,
+     "v": 1601578
+    },
+    {
+     "d": "2026-12-29",
+     "c": 2158.0,
+     "v": 2769420
     }
    ]
   },
@@ -2754,18 +2754,8 @@
    "symbol": "DIXON",
    "name": "Dixon Technologies",
    "sector": "Electronics mfg",
-   "mcap_cr": 75439.0,
+   "mcap_cr": 74399.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 14130.0,
-     "v": 206105
-    },
-    {
-     "d": "2026-08-17",
-     "c": 14025.0,
-     "v": 183631
-    },
     {
      "d": "2026-08-18",
      "c": 14150.0,
@@ -3205,6 +3195,16 @@
      "d": "2026-12-24",
      "c": 12384.0,
      "v": 324311
+    },
+    {
+     "d": "2026-12-28",
+     "c": 12325.0,
+     "v": 255988
+    },
+    {
+     "d": "2026-12-29",
+     "c": 12118.0,
+     "v": 254295
     }
    ]
   },
@@ -3212,18 +3212,8 @@
    "symbol": "TITAN",
    "name": "Titan",
    "sector": "Consumer",
-   "mcap_cr": 425418.0,
+   "mcap_cr": 421317.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 5056.2,
-     "v": 587764
-    },
-    {
-     "d": "2026-08-17",
-     "c": 5068.5,
-     "v": 565258
-    },
     {
      "d": "2026-08-18",
      "c": 5048.6,
@@ -3663,6 +3653,16 @@
      "d": "2026-12-24",
      "c": 4776.0,
      "v": 348935
+    },
+    {
+     "d": "2026-12-28",
+     "c": 4791.9,
+     "v": 381807
+    },
+    {
+     "d": "2026-12-29",
+     "c": 4758.0,
+     "v": 389760
     }
    ]
   },
@@ -3670,18 +3670,8 @@
    "symbol": "ASIANPAINT",
    "name": "Asian Paints",
    "sector": "Consumer",
-   "mcap_cr": 237680.0,
+   "mcap_cr": 234270.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 2696.3,
-     "v": 667311
-    },
-    {
-     "d": "2026-08-17",
-     "c": 2687.5,
-     "v": 312900
-    },
     {
      "d": "2026-08-18",
      "c": 2628.4,
@@ -4121,6 +4111,16 @@
      "d": "2026-12-24",
      "c": 2470.0,
      "v": 271326
+    },
+    {
+     "d": "2026-12-28",
+     "c": 2477.9,
+     "v": 269527
+    },
+    {
+     "d": "2026-12-29",
+     "c": 2441.8,
+     "v": 659671
     }
    ]
   },
@@ -4128,18 +4128,8 @@
    "symbol": "MARUTI",
    "name": "Maruti Suzuki",
    "sector": "Auto",
-   "mcap_cr": 413439.0,
+   "mcap_cr": 405736.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 13834.0,
-     "v": 216810
-    },
-    {
-     "d": "2026-08-17",
-     "c": 13760.0,
-     "v": 177071
-    },
     {
      "d": "2026-08-18",
      "c": 13691.0,
@@ -4579,6 +4569,16 @@
      "d": "2026-12-24",
      "c": 13231.0,
      "v": 256444
+    },
+    {
+     "d": "2026-12-28",
+     "c": 13150.0,
+     "v": 233561
+    },
+    {
+     "d": "2026-12-29",
+     "c": 12895.0,
+     "v": 403672
     }
    ]
   },
@@ -4586,18 +4586,8 @@
    "symbol": "LT",
    "name": "Larsen & Toubro",
    "sector": "Infra / EPC",
-   "mcap_cr": 580637.0,
+   "mcap_cr": 573757.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 4057.0,
-     "v": 934044
-    },
-    {
-     "d": "2026-08-17",
-     "c": 4086.7,
-     "v": 1066164
-    },
     {
      "d": "2026-08-18",
      "c": 4064.3,
@@ -5037,6 +5027,16 @@
      "d": "2026-12-24",
      "c": 4220.0,
      "v": 1007074
+    },
+    {
+     "d": "2026-12-28",
+     "c": 4220.0,
+     "v": 1423559
+    },
+    {
+     "d": "2026-12-29",
+     "c": 4183.8,
+     "v": 1171495
     }
    ]
   },
@@ -5044,18 +5044,8 @@
    "symbol": "ETERNAL",
    "name": "Eternal (Zomato)",
    "sector": "Internet",
-   "mcap_cr": 397739.0,
+   "mcap_cr": 396147.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 318.5,
-     "v": 30147388
-    },
-    {
-     "d": "2026-08-17",
-     "c": 318.0,
-     "v": 18972081
-    },
     {
      "d": "2026-08-18",
      "c": 315.9,
@@ -5495,6 +5485,16 @@
      "d": "2026-12-24",
      "c": 407.15,
      "v": 11092920
+    },
+    {
+     "d": "2026-12-28",
+     "c": 412.15,
+     "v": 17458455
+    },
+    {
+     "d": "2026-12-29",
+     "c": 411.25,
+     "v": 17146598
     }
    ]
   },
@@ -5502,18 +5502,8 @@
    "symbol": "TRENT",
    "name": "Trent",
    "sector": "Retail",
-   "mcap_cr": 171221.0,
+   "mcap_cr": 173141.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 2978.0,
-     "v": 1648536
-    },
-    {
-     "d": "2026-08-17",
-     "c": 2946.0,
-     "v": 689113
-    },
     {
      "d": "2026-08-18",
      "c": 2942.1,
@@ -5953,6 +5943,16 @@
      "d": "2026-12-24",
      "c": 3211.0,
      "v": 654253
+    },
+    {
+     "d": "2026-12-28",
+     "c": 3211.0,
+     "v": 658482
+    },
+    {
+     "d": "2026-12-29",
+     "c": 3251.4,
+     "v": 805900
     }
    ]
   },
@@ -5960,18 +5960,8 @@
    "symbol": "POLYCAB",
    "name": "Polycab",
    "sector": "Cables",
-   "mcap_cr": 107004.0,
+   "mcap_cr": 107147.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 9240.0,
-     "v": 128223
-    },
-    {
-     "d": "2026-08-17",
-     "c": 9370.0,
-     "v": 239095
-    },
     {
      "d": "2026-08-18",
      "c": 9139.0,
@@ -6411,6 +6401,16 @@
      "d": "2026-12-24",
      "c": 7085.0,
      "v": 226807
+    },
+    {
+     "d": "2026-12-28",
+     "c": 7100.0,
+     "v": 191195
+    },
+    {
+     "d": "2026-12-29",
+     "c": 7112.0,
+     "v": 454476
     }
    ]
   },
@@ -6418,18 +6418,8 @@
    "symbol": "HAL",
    "name": "Hindustan Aeronautics",
    "sector": "Defence PSU",
-   "mcap_cr": 377523.0,
+   "mcap_cr": 363814.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 5029.9,
-     "v": 1537351
-    },
-    {
-     "d": "2026-08-17",
-     "c": 5059.0,
-     "v": 1719795
-    },
     {
      "d": "2026-08-18",
      "c": 5099.0,
@@ -6869,6 +6859,16 @@
      "d": "2026-12-24",
      "c": 5678.0,
      "v": 655329
+    },
+    {
+     "d": "2026-12-28",
+     "c": 5645.0,
+     "v": 544178
+    },
+    {
+     "d": "2026-12-29",
+     "c": 5448.0,
+     "v": 1506094
     }
    ]
   },
@@ -6876,18 +6876,8 @@
    "symbol": "DEEPAKNTR",
    "name": "Deepak Nitrite",
    "sector": "Chemicals",
-   "mcap_cr": 21231.0,
+   "mcap_cr": 21581.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 1723.2,
-     "v": 234652
-    },
-    {
-     "d": "2026-08-17",
-     "c": 1780.5,
-     "v": 476775
-    },
     {
      "d": "2026-08-18",
      "c": 1771.0,
@@ -7327,6 +7317,16 @@
      "d": "2026-12-24",
      "c": 1570.1,
      "v": 102139
+    },
+    {
+     "d": "2026-12-28",
+     "c": 1556.6,
+     "v": 64423
+    },
+    {
+     "d": "2026-12-29",
+     "c": 1582.5,
+     "v": 99192
     }
    ]
   },
@@ -7334,18 +7334,8 @@
    "symbol": "COALINDIA",
    "name": "Coal India",
    "sector": "Mining PSU",
-   "mcap_cr": 237111.0,
+   "mcap_cr": 234708.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 407.1,
-     "v": 5000302
-    },
-    {
-     "d": "2026-08-17",
-     "c": 408.45,
-     "v": 4866733
-    },
     {
      "d": "2026-08-18",
      "c": 406.9,
@@ -7785,6 +7775,16 @@
      "d": "2026-12-24",
      "c": 383.0,
      "v": 3730560
+    },
+    {
+     "d": "2026-12-28",
+     "c": 384.75,
+     "v": 5453832
+    },
+    {
+     "d": "2026-12-29",
+     "c": 381.6,
+     "v": 5758542
     }
    ]
   },
@@ -7792,18 +7792,8 @@
    "symbol": "TATAPOWER",
    "name": "Tata Power",
    "sector": "Utilities",
-   "mcap_cr": 101525.0,
+   "mcap_cr": 100438.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 382.05,
-     "v": 8187038
-    },
-    {
-     "d": "2026-08-17",
-     "c": 381.5,
-     "v": 2658590
-    },
     {
      "d": "2026-08-18",
      "c": 381.0,
@@ -8243,6 +8233,16 @@
      "d": "2026-12-24",
      "c": 316.9,
      "v": 3578778
+    },
+    {
+     "d": "2026-12-28",
+     "c": 317.7,
+     "v": 2813348
+    },
+    {
+     "d": "2026-12-29",
+     "c": 315.05,
+     "v": 5222557
     }
    ]
   },
@@ -8250,18 +8250,8 @@
    "symbol": "ZYDUSLIFE",
    "name": "Zydus Lifesciences",
    "sector": "",
-   "mcap_cr": 129745.0,
+   "mcap_cr": 129516.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 1135.2,
-     "v": 804336
-    },
-    {
-     "d": "2026-08-17",
-     "c": 1131.5,
-     "v": 1927424
-    },
     {
      "d": "2026-08-18",
      "c": 1115.6,
@@ -8701,6 +8691,16 @@
      "d": "2026-12-24",
      "c": 1310.2,
      "v": 284757
+    },
+    {
+     "d": "2026-12-28",
+     "c": 1300.7,
+     "v": 510026
+    },
+    {
+     "d": "2026-12-29",
+     "c": 1301.0,
+     "v": 1068957
     }
    ]
   },
@@ -8708,18 +8708,8 @@
    "symbol": "HSCL",
    "name": "Himadri Speciality Chemical",
    "sector": "",
-   "mcap_cr": 27628.0,
+   "mcap_cr": 28069.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 781.05,
-     "v": 3402990
-    },
-    {
-     "d": "2026-08-17",
-     "c": 787.4,
-     "v": 3215825
-    },
     {
      "d": "2026-08-18",
      "c": 781.8,
@@ -9159,6 +9149,16 @@
      "d": "2026-12-24",
      "c": 551.35,
      "v": 370946
+    },
+    {
+     "d": "2026-12-28",
+     "c": 547.55,
+     "v": 370340
+    },
+    {
+     "d": "2026-12-29",
+     "c": 555.0,
+     "v": 11483305
     }
    ]
   },
@@ -9166,18 +9166,8 @@
    "symbol": "ZEEMEDIA",
    "name": "Zee Media Corporation",
    "sector": "",
-   "mcap_cr": 401.0,
+   "mcap_cr": 405.0,
    "series": [
-    {
-     "d": "2026-08-14",
-     "c": 9.63,
-     "v": 51464754
-    },
-    {
-     "d": "2026-08-17",
-     "c": 9.7,
-     "v": 16059867
-    },
     {
      "d": "2026-08-18",
      "c": 9.38,
@@ -9617,6 +9607,16 @@
      "d": "2026-12-24",
      "c": 6.17,
      "v": 355310
+    },
+    {
+     "d": "2026-12-28",
+     "c": 6.12,
+     "v": 515391
+    },
+    {
+     "d": "2026-12-29",
+     "c": 6.13,
+     "v": 204368
     }
    ]
   }
@@ -10149,6 +10149,24 @@
    "label": "Management"
   },
   {
+   "id": "106902022",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints Limited",
+   "category": "litigation",
+   "headline": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+   "why": null,
+   "score": 66,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Action(s) taken or orders passed",
+   "ts": "2026-12-29T13:41:11",
+   "related": [],
+   "tier": "glance",
+   "label": "Legal / regulatory"
+  },
+  {
    "id": "106898375",
    "symbol": "ASIANPAINT",
    "company": "Asian Paints Limited",
@@ -10481,7 +10499,7 @@
    "why": "Contract involves procurement, installation, and integration of upgraded systems, generating 30,000-35,000 man-hours of work.",
    "score": 44,
    "reasons": [
-    "₹650 cr, small vs size (0.17% of m-cap)"
+    "₹650 cr, small vs size (0.18% of m-cap)"
    ],
    "pdf": "https://nsearchives.nseindia.in/corporate/HAL_09122026153234_Dornier_contract.pdf",
    "people": [],
@@ -11824,6 +11842,114 @@
    "related": [],
    "tier": "routine",
    "label": "Investor meet"
+  },
+  {
+   "id": "106902103",
+   "symbol": "ZEEMEDIA",
+   "company": "Zee Media Corporation Limited",
+   "category": "unclassified",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/RSZMCL_29122026144115_STXFINALTWC.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Trading Window",
+   "ts": "2026-12-29T14:41:53",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
+  },
+  {
+   "id": "106902048",
+   "symbol": "TATAPOWER",
+   "company": "Tata Power Company Limited",
+   "category": "unclassified",
+   "headline": "Copy of Newspaper Publication",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/KSTPCL_29122026141440_Newspaper_Advertisment-Postal_Ballot.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Copy of Newspaper Publication",
+   "ts": "2026-12-29T14:15:17",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
+  },
+  {
+   "id": "106901927",
+   "symbol": "TATAPOWER",
+   "company": "Tata Power Company Limited",
+   "category": "unclassified",
+   "headline": "Copy of Newspaper Publication",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/KSTPCL_29122026125343_Newspaper.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Copy of Newspaper Publication",
+   "ts": "2026-12-29T12:54:54",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
+  },
+  {
+   "id": "106901823",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences Limited",
+   "category": "unclassified",
+   "headline": "General Updates",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/Cadilahc_29122026120558_SEIntimationSettlementAgreement.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "General Updates",
+   "ts": "2026-12-29T12:07:12",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
+  },
+  {
+   "id": "106900305",
+   "symbol": "DEEPAKNTR",
+   "company": "Deepak Nitrite Limited",
+   "category": "unclassified",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_28122026161854_NSE-TW-Letter-31-12-26.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Trading Window",
+   "ts": "2026-12-28T16:19:31",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
+  },
+  {
+   "id": "106900229",
+   "symbol": "POLYCAB",
+   "company": "Polycab India Limited",
+   "category": "unclassified",
+   "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "why": null,
+   "score": 4,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/POLYCAB_28122026160632_Intimation_Trading_Window_Closure.pdf",
+   "people": [],
+   "read_by": null,
+   "subject": "Trading Window",
+   "ts": "2026-12-28T16:08:14",
+   "related": [],
+   "tier": "routine",
+   "label": "Routine"
   },
   {
    "id": "106899026",
@@ -13207,42 +13333,6 @@
    "read_by": null,
    "subject": "ESOP/ESOS/ESPS",
    "ts": "2026-11-30T12:26:11",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106873526",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "unclassified",
-   "headline": "Establishment of Euro Medium Term Note Programme (\"MTN Programme\")",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_28112026180421_BSENSEIntimationMTNCommittee_Approval_for_program_establishment.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-11-28T18:04:47",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106873341",
-   "symbol": "COALINDIA",
-   "company": "Coal India Limited",
-   "category": "unclassified",
-   "headline": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015 - Imposition of fine by BSE and NSE",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/COALINDIA_28112026100606_Fine_Sep_26.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-11-28T10:06:22",
    "related": [],
    "tier": "routine",
    "label": "Routine"
