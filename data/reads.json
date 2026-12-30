@@ -1774,5 +1774,35 @@
 ],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-29T17:22:43"
+},
+"106904069": {
+"category": "litigation",
+"headline": "Asian Paints receives tax order for FY 2022-23 demanding Rs 2.17 cr including penalty",
+"why": "Tax demand of Rs 2.17 crore for disallowance of Input Tax Credit on expenses.",
+"materiality": 30,
+"amount_cr": 0.2173,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-30T16:00:24"
+},
+"106904628": {
+"category": "press_release",
+"headline": "Zydus and Formycon sign exclusive licensing agreement for pembrolizumab biosimilar FYB206 in Europe",
+"why": "Expands commercial rights for FYB206 into 21 European markets with annual reference product sales of USD 10.6 billion.",
+"materiality": 70,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-30T20:11:10"
+},
+"106904466": {
+"category": "credit_rating",
+"headline": "ICRA reaffirms and assigns [ICRA]AA (Stable)/[ICRA]A1+ and [ICRA]A1+ ratings for ₹2,980.86 crore facilities.",
+"why": null,
+"materiality": 60,
+"amount_cr": 2980.86,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-30T18:28:17"
 }
 }
