@@ -1804,5 +1804,55 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-30T18:28:17"
+},
+"106906192": {
+"category": "management_change",
+"headline": "Mr. Kaizad Bharucha superannuated as Deputy Managing Director effective December 31, 2026",
+"why": "Departs key managerial personnel role responsible for assets, risk management, and merger execution.",
+"materiality": 70,
+"amount_cr": null,
+"people": [
+{
+"name": "Kaizad Bharucha",
+"role": "Deputy Managing Director",
+"change": "retired",
+"effective": "December 31, 2026",
+"background": "Led diversified assets franchise including Retail Assets, Corporate Banking, Rural Banking, Sustainable Livelihood, MSME, SME, and Transportation Group. Handled CSR, ESG, and Inclusive Banking initiatives, and merger execution.",
+"previous": "Deputy Managing Director, HDFC Bank Limited",
+"reason": "Superannuation"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-31T20:25:56"
+},
+"106906091": {
+"category": "management_change",
+"headline": "Mr. Gourab Roy, Group Head – Operations, ATM and Administration, retired from HDFC Bank.",
+"why": "Senior management personnel retirement after 31 years of service.",
+"materiality": 30,
+"amount_cr": null,
+"people": [
+{
+"name": "Mr. Gourab Roy",
+"role": "Group Head – Operations, ATM and Administration and Senior Management Personnel",
+"change": "retired",
+"effective": "December 31, 2026",
+"background": "Associated with the Bank for nearly 31 years, responsible for overseeing Liability and Asset Operations, payment systems, cheque clearing, Cash Management Services (CMS), Currency Chest, ATMs, Gold Loans, Trade Finance, and Treasury Operations.",
+"previous": "Group Head – Operations, ATM and Administration",
+"reason": "superannuation"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-31T18:53:56"
+},
+"106906190": {
+"category": "litigation",
+"headline": "Eternal receives GST order of INR 25.71 cr plus penalty of INR 2.57 cr",
+"why": "Company faces tax demand of INR 28.28 crore for the period April 2022 to March 2023.",
+"materiality": 70,
+"amount_cr": 28.28,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2026-12-31T20:20:43"
 }
 }
