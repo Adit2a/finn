@@ -1854,5 +1854,35 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2026-12-31T20:20:43"
+},
+"106906712": {
+"category": "management_change",
+"headline": "Mr. N E Sridhar retires as Chief Sustainability Officer effective 1st January 2027",
+"why": null,
+"materiality": 20,
+"amount_cr": null,
+"people": [
+{
+"name": "N E Sridhar",
+"role": "Chief Sustainability Officer",
+"change": "retired",
+"effective": "1st January 2027",
+"background": null,
+"previous": null,
+"reason": "superannuating"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2027-01-01T11:19:33"
+},
+"106906962": {
+"category": "press_release",
+"headline": "December FY27 coal supplies reach record 76.6 MT with production at 82.2 MT",
+"why": "Record coal supplies of 76.6 MT and 9-month dispatches exceeding 600 MT reflect operational growth.",
+"materiality": 60,
+"amount_cr": null,
+"people": [],
+"model": "gemini-3.5-flash-lite",
+"ts": "2027-01-01T15:18:33"
 }
 }
