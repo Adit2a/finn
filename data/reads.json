@@ -1884,5 +1884,25 @@
 "people": [],
 "model": "gemini-3.5-flash-lite",
 "ts": "2027-01-01T15:18:33"
+},
+"106907320": {
+"category": "management_change",
+"headline": "Mr. R. Ganesan, Senior Vice President – L&T Construction, retired effective December 31, 2026",
+"why": "Early retirement of senior management personnel in key business verticals.",
+"materiality": 30,
+"amount_cr": null,
+"people": [
+{
+"name": "Mr. R. Ganesan",
+"role": "Senior Vice President – L&T Construction",
+"change": "retired",
+"effective": "2026-12-31",
+"background": null,
+"previous": null,
+"reason": "early retirement"
+}
+],
+"model": "gemini-3.5-flash-lite",
+"ts": "2027-01-02T11:43:38"
 }
 }

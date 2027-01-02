@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T00:23:03",
+ "generated_at": "2027-01-02T15:01:01",
  "window_days": 30,
  "holdings": [
   {
@@ -8,11 +8,6 @@
    "sector": "Conglomerate",
    "mcap_cr": 1665449.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 1313.2,
-     "v": 5546227
-    },
     {
      "d": "2026-08-21",
      "c": 1316.0,
@@ -457,6 +452,11 @@
      "d": "2026-12-31",
      "c": 1231.0,
      "v": 7247516
+    },
+    {
+     "d": "2027-01-01",
+     "c": 1230.7,
+     "v": 6177121
     }
    ]
   },
@@ -466,11 +466,6 @@
    "sector": "Bank",
    "mcap_cr": 1300530.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 725.05,
-     "v": 17603805
-    },
     {
      "d": "2026-08-21",
      "c": 726.95,
@@ -915,6 +910,11 @@
      "d": "2026-12-31",
      "c": 847.9,
      "v": 15517410
+    },
+    {
+     "d": "2027-01-01",
+     "c": 842.5,
+     "v": 6435264
     }
    ]
   },
@@ -924,11 +924,6 @@
    "sector": "NBFC",
    "mcap_cr": 699219.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 1095.0,
-     "v": 6741475
-    },
     {
      "d": "2026-08-21",
      "c": 1095.0,
@@ -1373,6 +1368,11 @@
      "d": "2026-12-31",
      "c": 1104.1,
      "v": 4973449
+    },
+    {
+     "d": "2027-01-01",
+     "c": 1102.0,
+     "v": 2410581
     }
    ]
   },
@@ -1382,11 +1382,6 @@
    "sector": "IT services",
    "mcap_cr": 906693.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 2298.0,
-     "v": 2047848
-    },
     {
      "d": "2026-08-21",
      "c": 2302.0,
@@ -1831,6 +1826,11 @@
      "d": "2026-12-31",
      "c": 2518.9,
      "v": 1964676
+    },
+    {
+     "d": "2027-01-01",
+     "c": 2506.0,
+     "v": 1349642
     }
    ]
   },
@@ -1840,11 +1840,6 @@
    "sector": "IT services",
    "mcap_cr": 103480.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 5674.0,
-     "v": 701333
-    },
     {
      "d": "2026-08-21",
      "c": 5667.5,
@@ -2289,6 +2284,11 @@
      "d": "2026-12-31",
      "c": 6136.0,
      "v": 192515
+    },
+    {
+     "d": "2027-01-01",
+     "c": 6240.0,
+     "v": 209936
     }
    ]
   },
@@ -2298,11 +2298,6 @@
    "sector": "Pharma",
    "mcap_cr": 513218.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 1904.0,
-     "v": 893691
-    },
     {
      "d": "2026-08-21",
      "c": 1902.4,
@@ -2747,6 +2742,11 @@
      "d": "2026-12-31",
      "c": 2136.0,
      "v": 2508718
+    },
+    {
+     "d": "2027-01-01",
+     "c": 2139.0,
+     "v": 1388801
     }
    ]
   },
@@ -2756,11 +2756,6 @@
    "sector": "Electronics mfg",
    "mcap_cr": 71430.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 14850.0,
-     "v": 639826
-    },
     {
      "d": "2026-08-21",
      "c": 14850.0,
@@ -3205,6 +3200,11 @@
      "d": "2026-12-31",
      "c": 11699.0,
      "v": 588841
+    },
+    {
+     "d": "2027-01-01",
+     "c": 11670.0,
+     "v": 187591
     }
    ]
   },
@@ -3214,11 +3214,6 @@
    "sector": "Consumer",
    "mcap_cr": 421698.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 5068.0,
-     "v": 614435
-    },
     {
      "d": "2026-08-21",
      "c": 5086.1,
@@ -3663,6 +3658,11 @@
      "d": "2026-12-31",
      "c": 4721.0,
      "v": 521102
+    },
+    {
+     "d": "2027-01-01",
+     "c": 4750.0,
+     "v": 272640
     }
    ]
   },
@@ -3672,11 +3672,6 @@
    "sector": "Consumer",
    "mcap_cr": 235099.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 2625.2,
-     "v": 476939
-    },
     {
      "d": "2026-08-21",
      "c": 2640.0,
@@ -4121,6 +4116,11 @@
      "d": "2026-12-31",
      "c": 2451.1,
      "v": 528801
+    },
+    {
+     "d": "2027-01-01",
+     "c": 2451.0,
+     "v": 204741
     }
    ]
   },
@@ -4130,11 +4130,6 @@
    "sector": "Auto",
    "mcap_cr": 408723.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 13809.0,
-     "v": 186272
-    },
     {
      "d": "2026-08-21",
      "c": 13565.0,
@@ -4579,6 +4574,11 @@
      "d": "2026-12-31",
      "c": 12878.0,
      "v": 181493
+    },
+    {
+     "d": "2027-01-01",
+     "c": 13000.0,
+     "v": 438777
     }
    ]
   },
@@ -4588,11 +4588,6 @@
    "sector": "Infra / EPC",
    "mcap_cr": 576990.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 4081.0,
-     "v": 1056060
-    },
     {
      "d": "2026-08-21",
      "c": 4093.0,
@@ -5037,6 +5032,11 @@
      "d": "2026-12-31",
      "c": 4200.0,
      "v": 749528
+    },
+    {
+     "d": "2027-01-01",
+     "c": 4193.5,
+     "v": 633835
     }
    ]
   },
@@ -5046,11 +5046,6 @@
    "sector": "Internet",
    "mcap_cr": 403336.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 327.95,
-     "v": 36661268
-    },
     {
      "d": "2026-08-21",
      "c": 328.0,
@@ -5495,6 +5490,11 @@
      "d": "2026-12-31",
      "c": 417.0,
      "v": 12776692
+    },
+    {
+     "d": "2027-01-01",
+     "c": 417.95,
+     "v": 13831718
     }
    ]
   },
@@ -5504,11 +5504,6 @@
    "sector": "Retail",
    "mcap_cr": 182525.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 2970.0,
-     "v": 325293
-    },
     {
      "d": "2026-08-21",
      "c": 2924.0,
@@ -5953,6 +5948,11 @@
      "d": "2026-12-31",
      "c": 3378.0,
      "v": 977002
+    },
+    {
+     "d": "2027-01-01",
+     "c": 3423.0,
+     "v": 1171961
     }
    ]
   },
@@ -5962,11 +5962,6 @@
    "sector": "Cables",
    "mcap_cr": 108436.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 9125.0,
-     "v": 270245
-    },
     {
      "d": "2026-08-21",
      "c": 8966.0,
@@ -6411,6 +6406,11 @@
      "d": "2026-12-31",
      "c": 7300.0,
      "v": 3194285
+    },
+    {
+     "d": "2027-01-01",
+     "c": 7195.0,
+     "v": 236986
     }
    ]
   },
@@ -6420,11 +6420,6 @@
    "sector": "Defence PSU",
    "mcap_cr": 359834.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 4998.0,
-     "v": 421506
-    },
     {
      "d": "2026-08-21",
      "c": 5000.0,
@@ -6869,6 +6864,11 @@
      "d": "2026-12-31",
      "c": 5433.0,
      "v": 968019
+    },
+    {
+     "d": "2027-01-01",
+     "c": 5380.5,
+     "v": 389161
     }
    ]
   },
@@ -6878,11 +6878,6 @@
    "sector": "Chemicals",
    "mcap_cr": 22142.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 1750.4,
-     "v": 127283
-    },
     {
      "d": "2026-08-21",
      "c": 1747.1,
@@ -7327,6 +7322,11 @@
      "d": "2026-12-31",
      "c": 1597.5,
      "v": 133208
+    },
+    {
+     "d": "2027-01-01",
+     "c": 1623.4,
+     "v": 112724
     }
    ]
   },
@@ -7336,11 +7336,6 @@
    "sector": "Mining PSU",
    "mcap_cr": 240346.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 402.5,
-     "v": 5070984
-    },
     {
      "d": "2026-08-21",
      "c": 405.2,
@@ -7785,6 +7780,11 @@
      "d": "2026-12-31",
      "c": 387.0,
      "v": 4434817
+    },
+    {
+     "d": "2027-01-01",
+     "c": 390.0,
+     "v": 5697683
     }
    ]
   },
@@ -7794,11 +7794,6 @@
    "sector": "Utilities",
    "mcap_cr": 103777.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 375.25,
-     "v": 4261349
-    },
     {
      "d": "2026-08-21",
      "c": 374.3,
@@ -8243,6 +8238,11 @@
      "d": "2026-12-31",
      "c": 321.0,
      "v": 3286027
+    },
+    {
+     "d": "2027-01-01",
+     "c": 324.75,
+     "v": 2603934
     }
    ]
   },
@@ -8252,11 +8252,6 @@
    "sector": "",
    "mcap_cr": 129975.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 1107.7,
-     "v": 987960
-    },
     {
      "d": "2026-08-21",
      "c": 1120.0,
@@ -8701,6 +8696,11 @@
      "d": "2026-12-31",
      "c": 1296.0,
      "v": 1172198
+    },
+    {
+     "d": "2027-01-01",
+     "c": 1303.0,
+     "v": 791396
     }
    ]
   },
@@ -8710,11 +8710,6 @@
    "sector": "",
    "mcap_cr": 28455.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 704.2,
-     "v": 12482496
-    },
     {
      "d": "2026-08-21",
      "c": 654.4,
@@ -9159,6 +9154,11 @@
      "d": "2026-12-31",
      "c": 566.95,
      "v": 2283132
+    },
+    {
+     "d": "2027-01-01",
+     "c": 563.95,
+     "v": 805608
     }
    ]
   },
@@ -9168,11 +9168,6 @@
    "sector": "",
    "mcap_cr": 386.0,
    "series": [
-    {
-     "d": "2026-08-20",
-     "c": 9.4,
-     "v": 4191629
-    },
     {
      "d": "2026-08-21",
      "c": 9.38,
@@ -9617,6 +9612,11 @@
      "d": "2026-12-31",
      "c": 5.91,
      "v": 1300804
+    },
+    {
+     "d": "2027-01-01",
+     "c": 5.89,
+     "v": 267144
     }
    ]
   }
@@ -10353,26 +10353,6 @@
    "label": "Management"
   },
   {
-   "id": "106876480",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "press_release",
-   "headline": "L&T wins major order for Phase-II of Terminal 2 at Bengaluru Airport",
-   "why": "Secured major order for terminal expansion, enhancing passenger handling capacity to 45 million passengers per annum.",
-   "score": 54,
-   "reasons": [
-    "₹7,500 cr ≈ 1.3% of market cap"
-   ],
-   "pdf": "https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf",
-   "people": [],
-   "read_by": "gemini-3.5-flash-lite",
-   "subject": "Bagging/Receiving of orders/contracts",
-   "ts": "2026-12-02T11:23:59",
-   "related": [],
-   "tier": "glance",
-   "label": "Press release"
-  },
-  {
    "id": "106904628",
    "symbol": "ZYDUSLIFE",
    "company": "Zydus Lifesciences Limited",
@@ -10530,6 +10510,34 @@
    "related": [],
    "tier": "glance",
    "label": "Press release"
+  },
+  {
+   "id": "106907320",
+   "symbol": "LT",
+   "company": "Larsen & Toubro Limited",
+   "category": "management_change",
+   "headline": "Mr. R. Ganesan, Senior Vice President – L&T Construction, retired effective December 31, 2026",
+   "why": "Early retirement of senior management personnel in key business verticals.",
+   "score": 45,
+   "reasons": [],
+   "pdf": "https://nsearchives.nseindia.in/corporate/PAM_02012027114257_IntimationCessationSMRGanesan020127.pdf",
+   "people": [
+    {
+     "name": "Mr. R. Ganesan",
+     "role": "Senior Vice President – L&T Construction",
+     "change": "retired",
+     "effective": "2026-12-31",
+     "background": null,
+     "previous": null,
+     "reason": "early retirement"
+    }
+   ],
+   "read_by": "gemini-3.5-flash-lite",
+   "subject": "Change in Management",
+   "ts": "2027-01-02T11:43:38",
+   "related": [],
+   "tier": "glance",
+   "label": "Management"
   },
   {
    "id": "106894099",
@@ -11294,24 +11302,6 @@
    "label": "Press release"
   },
   {
-   "id": "106876787",
-   "symbol": "BAJFINANCE",
-   "company": "Bajaj Finance Limited",
-   "category": "press_release",
-   "headline": "Final approval received for establishment of Euro Medium Terms Note Programme (the \"MTN Programme\")",
-   "why": null,
-   "score": 32,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_02122026164338_BSENSE_Intimation_MTN_-_Final_Approval_for_program_establishment.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-12-02T16:44:05",
-   "related": [],
-   "tier": "routine",
-   "label": "Press release"
-  },
-  {
    "id": "106894453",
    "symbol": "RELIANCE",
    "company": "Reliance Industries Limited",
@@ -11948,22 +11938,22 @@
    "label": "Investor meet"
   },
   {
-   "id": "106877090",
-   "symbol": "LT",
-   "company": "Larsen & Toubro Limited",
-   "category": "investor_meetings",
-   "headline": "Schedule of meet",
+   "id": "106907346",
+   "symbol": "DEEPAKNTR",
+   "company": "Deepak Nitrite Limited",
+   "category": "unclassified",
+   "headline": "General Updates - Change of Name of Wholly owned subsidiary of the Company",
    "why": null,
-   "score": 8,
+   "score": 4,
    "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/PAM_02122026214319_Intimation02122026-1.pdf",
+   "pdf": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02012027122749_NSE-DNL-Change_name_WOS.pdf",
    "people": [],
    "read_by": null,
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "ts": "2026-12-02T21:44:26",
+   "subject": "General Updates",
+   "ts": "2027-01-02T12:28:14",
    "related": [],
    "tier": "routine",
-   "label": "Investor meet"
+   "label": "Routine"
   },
   {
    "id": "106907186",
@@ -13512,114 +13502,6 @@
    "related": [],
    "tier": "routine",
    "label": "Routine"
-  },
-  {
-   "id": "106877088",
-   "symbol": "DEEPAKNTR",
-   "company": "Deepak Nitrite Limited",
-   "category": "unclassified",
-   "headline": "General Updates - Investor Presentation",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02122026213702_Deepak_Nitrite_Corporate_Deck_Nov-26-F.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-12-02T21:37:20",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106877085",
-   "symbol": "DEEPAKNTR",
-   "company": "Deepak Nitrite Limited",
-   "category": "unclassified",
-   "headline": "General Updates",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02122026213226_NSEDISCLOSURE02122026.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-12-02T21:33:14",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106877066",
-   "symbol": "ETERNAL",
-   "company": "ETERNAL LIMITED",
-   "category": "unclassified",
-   "headline": "General update",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/ZOMATO_02122026203429_DisclosureStockeexchangesigned.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Updates",
-   "ts": "2026-12-02T20:34:58",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106876839",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "unclassified",
-   "headline": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/SUNSEC_02122026171444_SEIntimation_IEPF.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Copy of Newspaper Publication",
-   "ts": "2026-12-02T17:17:39",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106876794",
-   "symbol": "PERSISTENT",
-   "company": "Persistent Systems Limited",
-   "category": "unclassified",
-   "headline": "General Updates",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_02122026164935_PSLESGRatingissuedbyNSESustainabilityRatingsandAnalyticsLtdSd.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "General Updates",
-   "ts": "2026-12-02T16:49:53",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
-  },
-  {
-   "id": "106876667",
-   "symbol": "POLYCAB",
-   "company": "Polycab India Limited",
-   "category": "unclassified",
-   "headline": "Copy of Newspaper Publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
-   "why": null,
-   "score": 4,
-   "reasons": [],
-   "pdf": "https://nsearchives.nseindia.in/corporate/POLYCAB_02122026150726_IntimationtoStockexchange.pdf",
-   "people": [],
-   "read_by": null,
-   "subject": "Copy of Newspaper Publication",
-   "ts": "2026-12-02T15:07:52",
-   "related": [],
-   "tier": "routine",
-   "label": "Routine"
   }
  ],
  "upcoming": [
@@ -13700,11 +13582,13 @@
   ]
  },
  "llm": {
-  "calls": 0,
+  "calls": 1,
   "cached": 0,
-  "in": 0,
-  "out": 0,
-  "models": [],
-  "remembered": 36
+  "in": 1361,
+  "out": 180,
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "remembered": 35
  }
 }
